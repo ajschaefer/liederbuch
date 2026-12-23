@@ -1,0 +1,633 @@
+/*
+  DEIN LIEDERBUCH
+  Nur in dieser Datei stehen Lieder. So ist ein Lied aufgebaut:
+
+    id      Kurzname ohne Leerzeichen und Umlaute, darf nur einmal vorkommen
+    titel   So steht das Lied in der Liste
+    tonart  Grundtonart, z. B. "G" oder "Am"
+    text    Der Liedtext zwischen zwei `-Zeichen
+
+  Akkorde stehen in eckigen Klammern direkt vor der Silbe: Blät[G]ter
+  Eine Leerzeile beginnt eine neue Strophe.
+  Schreibweise deutsch: H7 (nicht B7), B (nicht Bb). Sonst C#, F#, Eb, Ab.
+*/
+const LIEDER = [
+
+  {
+    id: "alle-jahre-wieder",
+    titel: "Alle Jahre wieder",
+    tonart: "D",
+    text: `
+[D]Alle Jahre wie[A7]der
+[D]kommt das [G]Christus[A7]kind
+[D]auf die [G]Erde [D]nie[A7]der,
+[D]wo wir [A7]Menschen [D]sind.
+
+[D]Kehrt mit seinem Se[A7]gen
+[D]ein in [G]jedes [A7]Haus,
+[D]geht auf [G]allen [D]We[A7]gen
+[D]mit uns [A7]ein und [D]aus.
+
+[D]Ist auch mir zur Sei[A7]te,
+[D]still und [G]uner[A7]kannt,
+[D]dass es [G]treu mich [D]lei[A7]te
+[D]an der [A7]lieben [D]Hand.
+`
+  },
+
+  {
+    id: "am-weihnachtsbaum",
+    titel: "Am Weihnachtsbaum die Lichter brennen",
+    tonart: "D",
+    text: `
+[D]Am Weihnachtsbaum die Lichter brennen,
+wie glänzt er [A7]festlich, lieb und [D]mild,
+als spräch' er: [G]Wollt in mir er[D]kennen
+getreuer [A7]Hoffnung stilles [D]Bild!
+
+[D]Die Kinder stehn mit hellen Blicken,
+das Auge [A7]lacht, es lacht das [D]Herz;
+o fröhlich', [G]seliges Ent[D]zücken!
+Die Alten [A7]schauen himmel[D]wärts.
+
+[D]Zwei Engel sind hereingetreten,
+kein Auge [A7]hat sie kommen [D]sehn;
+sie gehn zum [G]Weihnachtstisch und [D]beten
+und wenden [A7]wieder sich und [D]gehn.
+`
+  },
+
+  {
+    id: "der-christbaum",
+    titel: "Der Christbaum ist der schönste Baum",
+    tonart: "G",
+    text: `
+Der [G]Christbaum [D7]ist der [G]schönste Baum,
+den wir auf [C]Erden [G]ken[D7]nen.
+Im [G]Garten [C]klein, im engsten Raum,
+wie [D7]lieblich blüht der [G]Wunderbaum,
+wenn [C]seine [G]Lichter brennen,
+wenn seine Lichter brennen, ja [D7]bren[G]nen.
+
+Denn [G]sieh, in [D7]dieser [G]Wundernacht
+ist einst der [C]Herr ge[G]bo[D7]ren,
+der [G]Heiland, [C]der uns selig macht.
+Hätt' [D7]er den Himmel [G]nicht gebracht,
+wär' [C]alle [G]Welt verloren,
+wär' alle Welt verloren, ver[D7]lo[G]ren.
+
+Doch [G]nun ist [D7]Freud' und [G]Seligkeit,
+ist jede [C]Nacht voll [G]Ker[D7]zen.
+Auch [G]dir, mein [C]Kind, ist das bereit't,
+dein [D7]Jesus schenkt dir [G]alles heut',
+gern [C]wohnt er [G]dir im Herzen,
+gern wohnt er dir im Herzen, im [D7]Her[G]zen.
+`
+  },
+
+  {
+    id: "es-ist-ein-ros-entsprungen",
+    titel: "Es ist ein Ros entsprungen",
+    tonart: "G",
+    text: `
+[G]Es ist ein [C]Ros ent[G]sprungen
+[C]aus ei[D7]ner Wurzel [G]zart,
+wie uns die [C]Alten [G]sungen,
+[C]von Jes[D7]se kam die [G]Art
+und [D]hat ein [Em]Blümlein [D]bracht
+[G]mitten im [C]kalten [G]Winter
+[C]wohl zu [D7]der halben [G]Nacht.
+
+[G]Das Blümlein, [C]das ich [G]meine,
+[C]davon [D7]Jesaja [G]sagt,
+hat uns ge[C]bracht al[G]leine
+[C]Marie, [D7]die reine [G]Magd.
+Aus [D]Gottes [Em]ew'gem [D]Rat
+[G]hat sie ein [C]Kind ge[G]boren
+[C]wohl zu [D7]der halben [G]Nacht.
+
+[G]Das Blüme[C]lein so [G]kleine,
+[C]das duf[D7]tet uns so [G]süß;
+mit seinem [C]hellen [G]Scheine
+[C]vertreibt's [D7]die Finster[G]nis.
+Wahr' [D]Mensch und [Em]wahrer [D]Gott,
+[G]hilft uns aus [C]allem [G]Leide,
+[C]rettet [D7]von Sünd' und [G]Tod.
+`
+  },
+
+  {
+    id: "froehliche-weihnacht-ueberall",
+    titel: "Fröhliche Weihnacht überall",
+    tonart: "G",
+    text: `
+[G]Fröhliche Weihnacht überall
+tönet durch die Lüfte [D7]froher [G]Schall.
+[D7]Weihnachtston, [G]Weihnachtsbaum,
+[D7]Weihnachts[G]duft in [D7]jedem Raum!
+[G]Fröhliche Weihnacht überall
+tönet durch die Lüfte [D7]froher [G]Schall.
+
+[D7]Darum alle [G]stimmet
+[C]in den Jubelton,
+[D7]denn es kommt das [G]Licht der Welt
+von des Va[D7]ters [G]Thron.
+
+[G]Fröhliche Weihnacht überall
+tönet durch die Lüfte [D7]froher [G]Schall.
+[D7]Weihnachtston, [G]Weihnachtsbaum,
+[D7]Weihnachts[G]duft in [D7]jedem Raum!
+[G]Fröhliche Weihnacht überall
+tönet durch die Lüfte [D7]froher [G]Schall.
+
+[D7]Licht auf dunklem [G]Wege,
+[C]unser Licht bist du;
+[D7]denn du führst, die [G]dir vertraun,
+ein zur sel'[D7]gen [G]Ruh'.
+
+[G]Fröhliche Weihnacht überall
+tönet durch die Lüfte [D7]froher [G]Schall.
+[D7]Weihnachtston, [G]Weihnachtsbaum,
+[D7]Weihnachts[G]duft in [D7]jedem Raum!
+[G]Fröhliche Weihnacht überall
+tönet durch die Lüfte [D7]froher [G]Schall.
+
+[D7]Was wir andern [G]taten,
+[C]sei getan für dich,
+[D7]dass bekennen [G]jeder muss:
+Christkind kam [D7]für [G]mich.
+
+[G]Fröhliche Weihnacht überall
+tönet durch die Lüfte [D7]froher [G]Schall.
+[D7]Weihnachtston, [G]Weihnachtsbaum,
+[D7]Weihnachts[G]duft in [D7]jedem Raum!
+[G]Fröhliche Weihnacht überall
+tönet durch die Lüfte [D7]froher [G]Schall.
+`
+  },
+
+  {
+    id: "ihr-kinderlein-kommet",
+    titel: "Ihr Kinderlein, kommet",
+    tonart: "D",
+    text: `
+[D]Ihr Kinderlein, kommet, o [A7]kommet doch [D]all,
+zur Krippe her kommet in [A7]Bethlehems [D]Stall
+und [A7]seht, was in dieser hoch[D]heiligen [G]Nacht
+der [D]Vater im Himmel für [A7]Freude uns [D]macht!
+
+[D]O seht in der Krippe im [A7]nächtlichen [D]Stall,
+seht hier bei des Lichtleins hell[A7]glänzendem [D]Strahl
+in [A7]reinlichen Windeln das [D]himmlische [G]Kind,
+viel [D]schöner und holder, als [A7]Engelein [D]sind.
+
+[D]Da liegt es, das Kindlein, auf [A7]Heu und auf [D]Stroh,
+Maria und Josef be[A7]trachten es [D]froh.
+Die [A7]redlichen Hirten knien [D]betend da[G]vor,
+hoch [D]oben schwebt jubelnd der [A7]Engelein [D]Chor.
+`
+  },
+
+  {
+    id: "jingle-bells",
+    titel: "Jingle Bells",
+    tonart: "G",
+    text: `
+[G]Dashing through the snow
+in a one-horse open [C]sleigh,
+o'er the fields we [D7]go,
+laughing all the [G]way.
+Bells on bobtail ring,
+making spirits [C]bright,
+what fun it is to [D7]ride and sing
+a sleighing song to[G]night!
+
+[G]Jingle bells, jingle bells,
+jingle all the way!
+[C]Oh, what fun it [G]is to ride
+in a [A7]one-horse open [D7]sleigh, hey!
+[G]Jingle bells, jingle bells,
+jingle all the way!
+[C]Oh, what fun it [G]is to ride
+in a [D7]one-horse open [G]sleigh!
+
+[G]A day or two ago
+I thought I'd take a [C]ride,
+and soon Miss Fannie [D7]Bright
+was seated by my [G]side.
+The horse was lean and lank,
+misfortune seemed his [C]lot,
+he got into a [D7]drifted bank
+and then we got up[G]sot.
+
+[G]Jingle bells, jingle bells,
+jingle all the way!
+[C]Oh, what fun it [G]is to ride
+in a [A7]one-horse open [D7]sleigh, hey!
+[G]Jingle bells, jingle bells,
+jingle all the way!
+[C]Oh, what fun it [G]is to ride
+in a [D7]one-horse open [G]sleigh!
+`
+  },
+
+  {
+    id: "josef-lieber-josef-mein",
+    titel: "Josef, lieber Josef mein",
+    tonart: "D",
+    text: `
+[D]Josef, lieber Josef mein,
+hilf mir wiegen mein Kindelein.
+[A7]Gott, der wird dein Lohner sein
+im [D]Himmelreich, der [A7]Jungfrau Sohn Ma[D]ria.
+Eia! Eia!
+
+[D]Gerne, liebe Maria mein,
+helf' ich dir wiegen das Kindelein.
+[A7]Gott, der wird mein Lohner sein
+im [D]Himmelreich, der [A7]Jungfrau Sohn Ma[D]ria.
+Eia! Eia!
+
+[D]Freu dich nun, o Christenschar,
+der himmlische König klar
+[A7]nahm die Menschheit offenbar,
+den [D]uns gebar die [A7]reine Magd Ma[D]ria.
+Eia! Eia!
+`
+  },
+
+  {
+    id: "kling-gloeckchen",
+    titel: "Kling, Glöckchen, klingelingeling",
+    tonart: "D",
+    text: `
+[D]Kling, Glöckchen, klingelingeling,
+[A7]kling, Glöckchen, [D]kling!
+[A7]Lasst mich ein, ihr Kinder,
+ist so kalt der Win[D]ter,
+[E7]öffnet mir die [A]Türen,
+[E7]lasst mich nicht erfrie[A]ren!
+[D]Kling, Glöckchen, klingelingeling,
+[A7]kling, Glöckchen, [D]kling!
+
+[D]Kling, Glöckchen, klingelingeling,
+[A7]kling, Glöckchen, [D]kling!
+[A7]Mädchen, hört, und Bübchen,
+macht mir auf das Stüb[D]chen,
+[E7]bring' euch viele [A]Gaben,
+[E7]sollt euch dran erla[A]ben!
+[D]Kling, Glöckchen, klingelingeling,
+[A7]kling, Glöckchen, [D]kling!
+
+[D]Kling, Glöckchen, klingelingeling,
+[A7]kling, Glöckchen, [D]kling!
+[A7]Hell erglühn die Kerzen,
+öffnet mir die Her[D]zen,
+[E7]will drin wohnen [A]fröhlich,
+[E7]frommes Kind, wie se[A]lig!
+[D]Kling, Glöckchen, klingelingeling,
+[A7]kling, Glöckchen, [D]kling!
+`
+  },
+
+  {
+    id: "kommet-ihr-hirten",
+    titel: "Kommet, ihr Hirten",
+    tonart: "G",
+    text: `
+[G]Kommet, ihr Hirten, ihr Männer [D7]und [G]Fraun,
+kommet, das liebliche Kindlein [D7]zu [G]schaun!
+Christus, der Herr, ist heute ge[D7]boren,
+[G]den Gott zum Heiland euch hat er[D7]koren.
+[G]Fürchtet [D7]euch [G]nicht!
+
+[G]Lasset uns sehen in Bethle[D7]hems [G]Stall,
+was uns verheißen der himmli[D7]sche [G]Schall!
+Was wir dort finden, lasset uns [D7]künden,
+[G]lasset uns preisen in frommen [D7]Weisen:
+[G]Halle[D7]lu[G]ja!
+
+[G]Wahrlich, die Engel verkündi[D7]gen [G]heut
+Bethlehems Hirtenvolk gar gro[D7]ße [G]Freud:
+Nun soll es werden Friede auf [D7]Erden,
+[G]den Menschen allen ein Wohlge[D7]fallen:
+[G]Ehre [D7]sei [G]Gott!
+`
+  },
+
+  {
+    id: "lasst-uns-froh-und-munter-sein",
+    titel: "Lasst uns froh und munter sein",
+    tonart: "D",
+    text: `
+[D]Lasst uns froh und munter sein
+[A7]und uns recht von Herzen freun!
+[D]Lustig, lustig, traleralera!
+Bald ist Nikolausa[A7]bend da,
+[D]bald ist Nikolausa[A7]bend [D]da!
+
+[D]Dann stell' ich den Teller auf,
+[A7]Nik'laus legt gewiss was drauf.
+[D]Lustig, lustig, traleralera!
+Bald ist Nikolausa[A7]bend da,
+[D]bald ist Nikolausa[A7]bend [D]da!
+
+[D]Wenn ich schlaf', dann träume ich:
+[A7]Jetzt bringt Nik'laus was für mich.
+[D]Lustig, lustig, traleralera!
+Bald ist Nikolausa[A7]bend da,
+[D]bald ist Nikolausa[A7]bend [D]da!
+`
+  },
+
+  {
+    id: "leise-rieselt-der-schnee",
+    titel: "Leise rieselt der Schnee",
+    tonart: "G",
+    text: `
+[G]Leise rieselt der Schnee,
+[C]still und starr liegt der [G]See,
+[D7]weihnachtlich glänzet der [G]Wald:
+[Am]Freue dich, [D7]Christkind kommt [G]bald!
+
+[G]In den Herzen ist's warm,
+[C]still schweigt Kummer und [G]Harm,
+[D7]Sorge des Lebens ver[G]hallt:
+[Am]Freue dich, [D7]Christkind kommt [G]bald!
+
+[G]Bald ist heilige Nacht,
+[C]Chor der Engel er[G]wacht,
+[D7]horch nur, wie lieblich es [G]schallt:
+[Am]Freue dich, [D7]Christkind kommt [G]bald!
+`
+  },
+
+  {
+    id: "macht-hoch-die-tuer",
+    titel: "Macht hoch die Tür",
+    tonart: "D",
+    text: `
+[D]Macht hoch die Tür, die Tor macht [A7]weit;
+es kommt der [D]Herr der [A7]Herrlich[D]keit,
+ein [A7]König [D]aller [E7]König[A]reich,
+ein [D]Heiland aller [E7]Welt zu[A]gleich,
+der [G]Heil und Leben mit sich [D]bringt;
+der[G]halben jauchzt, mit Freuden [D]singt:
+Gelobet [G]sei mein [A]Gott,
+mein [G]Schöpfer [A7]reich von [D]Rat.
+
+[D]Er ist gerecht, ein Helfer [A7]wert;
+Sanftmütig[D]keit ist [A7]sein Ge[D]fährt,
+sein [A7]Königs[D]kron' ist [E7]Heilig[A]keit,
+sein [D]Zepter ist Barm[E7]herzig[A]keit;
+all [G]unsre Not zum End' er [D]bringt,
+der[G]halben jauchzt, mit Freuden [D]singt:
+Gelobet [G]sei mein [A]Gott,
+mein [G]Heiland [A7]groß von [D]Tat.
+
+[D]Komm, o mein Heiland Jesu [A7]Christ,
+meins Herzens [D]Tür dir [A7]offen [D]ist.
+Ach [A7]zieh mit [D]deiner [E7]Gnade [A]ein,
+dein [D]Freundlichkeit auch [E7]uns er[A]schein.
+Dein [G]Heil'ger Geist uns führ und [D]leit
+den [G]Weg zur ew'gen Selig[D]keit.
+Dem Namen [G]dein, o [A]Herr,
+sei [G]ewig [A7]Preis und [D]Ehr.
+`
+  },
+
+  {
+    id: "morgen-kommt-der-weihnachtsmann",
+    titel: "Morgen kommt der Weihnachtsmann",
+    tonart: "D",
+    text: `
+[D]Morgen kommt der [G]Weihnachts[D]mann,
+[G]kommt mit [D]seinen [A7]Ga[D]ben.
+Trommel, [G]Pfeifen [D]und Ge[A7]wehr,
+[D]Fahn' und [G]Säbel [D]und noch [A7]mehr,
+[D]ja, ein ganzes [G]Krieges[D]heer
+[G]möcht' ich [D]gerne [A7]ha[D]ben!
+
+[D]Bring uns, lieber [G]Weihnachts[D]mann,
+[G]bring auch [D]morgen, [A7]brin[D]ge
+Muske[G]tier und [D]Grena[A7]dier,
+[D]Zottel[G]bär und [D]Panther[A7]tier,
+[D]Ross und Esel, [G]Schaf und [D]Stier,
+[G]lauter [D]schöne [A7]Din[D]ge!
+
+[D]Doch du weißt ja [G]unsern [D]Wunsch,
+[G]kennst ja [D]unsre [A7]Her[D]zen.
+Kinder, [G]Vater [D]und Ma[A7]ma,
+[D]auch so[G]gar der [D]Großpa[A7]pa,
+[D]alle, alle [G]sind wir [D]da,
+[G]warten [D]dein mit [A7]Schmer[D]zen.
+`
+  },
+
+  {
+    id: "morgen-kinder-wirds-was-geben",
+    titel: "Morgen, Kinder, wird's was geben",
+    tonart: "G",
+    text: `
+[G]Morgen, Kinder, [D7]wird's was [G]geben,
+morgen werden [D7]wir uns [G]freun!
+Welch ein Jubel, [D7]welch ein [G]Leben
+wird in unserm [D7]Hause [G]sein!
+Einmal [C]werden wir noch [G]wach,
+heißa, [C]dann ist [D7]Weihnachts[G]tag!
+
+[G]Wie wird dann die [D7]Stube [G]glänzen
+von der großen [D7]Lichter[G]zahl,
+schöner als bei [D7]frohen [G]Tänzen
+ein geputzter [D7]Kronen[G]saal!
+Wisst ihr [C]noch, wie vor'ges [G]Jahr
+es am [C]Heil'gen [D7]Abend [G]war?
+
+[G]Welch ein schöner [D7]Tag ist [G]morgen!
+Neue Freude [D7]hoffen [G]wir.
+Unsre guten [D7]Eltern [G]sorgen
+lange, lange [D7]schon da[G]für.
+O ge[C]wiss, wer sie nicht [G]ehrt,
+ist der [C]ganzen [D7]Lust nicht [G]wert.
+`
+  },
+
+  {
+    id: "o-du-froehliche",
+    titel: "O du fröhliche",
+    tonart: "D",
+    text: `
+[D]O [G]du [D]fröhliche, o [G]du [D]selige,
+gnaden[E7]bringende [A]Weih[E7]nachts[A]zeit!
+[A7]Welt ging verloren, [D]Christ ist geboren:
+[G]Freue, freue [D]dich, o Chris[A7]ten[D]heit!
+
+[D]O [G]du [D]fröhliche, o [G]du [D]selige,
+gnaden[E7]bringende [A]Weih[E7]nachts[A]zeit!
+[A7]Christ ist erschienen, [D]uns zu versühnen:
+[G]Freue, freue [D]dich, o Chris[A7]ten[D]heit!
+
+[D]O [G]du [D]fröhliche, o [G]du [D]selige,
+gnaden[E7]bringende [A]Weih[E7]nachts[A]zeit!
+[A7]Himmlische Heere [D]jauchzen dir Ehre:
+[G]Freue, freue [D]dich, o Chris[A7]ten[D]heit!
+`
+  },
+
+  {
+    id: "o-tannenbaum",
+    titel: "O Tannenbaum",
+    tonart: "G",
+    text: `
+O [G]Tannenbaum, o Tannenbaum,
+wie [D7]grün sind deine Blät[G]ter!
+Du grünst nicht [C]nur zur [D7]Sommerzeit,
+nein, auch im Winter, [G]wenn es schneit.
+O Tannenbaum, o Tannenbaum,
+wie [D7]grün sind deine Blät[G]ter!
+
+O [G]Tannenbaum, o Tannenbaum,
+du [D7]kannst mir sehr gefal[G]len!
+Wie oft hat [C]nicht zur [D7]Weihnachtszeit
+ein Baum von dir mich [G]hoch erfreut!
+O Tannenbaum, o Tannenbaum,
+du [D7]kannst mir sehr gefal[G]len!
+
+O [G]Tannenbaum, o Tannenbaum,
+dein [D7]Kleid will mich was leh[G]ren:
+Die Hoffnung [C]und Be[D7]ständigkeit
+gibt Trost und Kraft zu [G]jeder Zeit.
+O Tannenbaum, o Tannenbaum,
+dein [D7]Kleid will mich was leh[G]ren.
+`
+  },
+
+  {
+    id: "schneefloeckchen-weissroeckchen",
+    titel: "Schneeflöckchen, Weißröckchen",
+    tonart: "D",
+    text: `
+Schnee[D]flöckchen, Weiß[A7]röckchen,
+wann kommst du ge[D]schneit?
+Du wohnst in den [A7]Wolken,
+dein [D]Weg ist [A7]so [D]weit.
+
+Komm, [D]setz dich ans [A7]Fenster,
+du lieblicher [D]Stern,
+malst Blumen und [A7]Blätter,
+wir [D]haben [A7]dich [D]gern.
+
+Schnee[D]flöckchen, Weiß[A7]röckchen,
+komm zu uns ins [D]Tal.
+Dann baun wir den [A7]Schneemann
+und [D]werfen [A7]den [D]Ball.
+`
+  },
+
+  {
+    id: "stille-nacht",
+    titel: "Stille Nacht",
+    tonart: "A",
+    text: `
+[A]Stille Nacht, heilige Nacht!
+[E7]Alles schläft, [A]einsam wacht
+[D]nur das traute, hoch[A]heilige Paar.
+[D]Holder Knabe im [A]lockigen Haar,
+[E7]schlaf in himmlischer [A]Ruh,
+schlaf in [E7]himmlischer [A]Ruh.
+
+[A]Stille Nacht, heilige Nacht!
+[E7]Hirten erst [A]kundgemacht,
+[D]durch der Engel [A]Halleluja
+[D]tönt es laut von [A]fern und nah:
+[E7]Christ, der Retter, ist [A]da,
+Christ, der [E7]Retter, ist [A]da!
+
+[A]Stille Nacht, heilige Nacht!
+[E7]Gottes Sohn, [A]o wie lacht
+[D]Lieb aus deinem [A]göttlichen Mund,
+[D]da uns schlägt die [A]rettende Stund',
+[E7]Christ, in deiner Ge[A]burt,
+Christ, in [E7]deiner Ge[A]burt.
+`
+  },
+
+  {
+    id: "still-still-still",
+    titel: "Still, still, still, weil's Kindlein schlafen will",
+    tonart: "D",
+    text: `
+[D]Still, still, still, weil's [A7]Kindlein schlafen [D]will.
+Ma[A7]ria tut es [D]niedersingen,
+[A7]ihre keusche [D]Brust darbringen.
+[D]Still, still, still, weil's [A7]Kindlein schlafen [D]will.
+
+[D]Schlaf, schlaf, schlaf, mein [A7]liebes Kindlein, [D]schlaf!
+Die [A7]Englein tun schön [D]musizieren,
+[A7]vor dem Kripplein [D]jubilieren.
+[D]Schlaf, schlaf, schlaf, mein [A7]liebes Kindlein, [D]schlaf!
+
+[D]Groß, groß, groß, die [A7]Lieb' ist über[D]groß!
+Gott [A7]hat den Himmels[D]thron verlassen
+[A7]und muss reisen [D]auf den Straßen.
+[D]Groß, groß, groß, die [A7]Lieb' ist über[D]groß!
+`
+  },
+
+  {
+    id: "suesser-die-glocken-nie-klingen",
+    titel: "Süßer die Glocken nie klingen",
+    tonart: "D",
+    text: `
+[D]Süßer die Glocken nie [A7]klingen
+als zu der Weihnachts[D]zeit,
+ist, als ob Engelein [G]singen
+[D]wieder von [A7]Frieden und [D]Freud',
+[A7]wie sie ge[D]sungen in seliger [A7]Nacht,
+wie sie ge[D]sungen in seliger [A7]Nacht!
+[D]Glocken mit heiligem [G]Klang,
+[D]klingt doch die [A7]Erde ent[D]lang!
+
+[D]O wenn die Glocken er[A7]klingen,
+schnell sie das Christkindlein [D]hört,
+tut sich vom Himmel dann [G]schwingen,
+[D]eilet her[A7]nieder zur [D]Erd'.
+[A7]Segnet den [D]Vater, die Mutter, das [A7]Kind,
+segnet den [D]Vater, die Mutter, das [A7]Kind!
+[D]Glocken mit heiligem [G]Klang,
+[D]klingt doch die [A7]Erde ent[D]lang!
+
+[D]Klinget mit lieblichem [A7]Schalle
+über die Meere noch [D]weit,
+dass sich erfreuen doch [G]alle
+[D]seliger [A7]Weihnachts[D]zeit.
+[A7]Alle auf[D]jauchzen mit einem Ge[A7]sang,
+alle auf[D]jauchzen mit einem Ge[A7]sang!
+[D]Glocken mit heiligem [G]Klang,
+[D]klingt doch die [A7]Erde ent[D]lang!
+`
+  },
+
+  {
+    id: "vom-himmel-hoch",
+    titel: "Vom Himmel hoch, da komm ich her",
+    tonart: "D",
+    text: `
+[D]Vom [A7]Himmel hoch, da [G]komm [A7]ich [D]her,
+ich bring' euch gute [A7]neue [D]Mär;
+der [G]guten [A7]Mär bring [G]ich so [A7]viel,
+[D]da[A7]von ich [D]singn [G]und sa[A7]gen [D]will.
+
+[D]Euch [A7]ist ein Kindlein [G]heut [A7]ge[D]born
+von einer Jungfrau [A7]auser[D]korn,
+ein [G]Kinde[A7]lein so [G]zart und [A7]fein,
+[D]das [A7]soll eu'r [D]Freud [G]und Won[A7]ne [D]sein.
+
+[D]Des [A7]lasst uns alle [G]fröh[A7]lich [D]sein
+und mit den Hirten [A7]gehn hi[D]nein,
+zu [G]sehn, was [A7]Gott uns [G]hat be[A7]schert,
+[D]mit [A7]seinem [D]lie[G]ben Sohn [A7]ver[D]ehrt.
+`
+  },
+
+];

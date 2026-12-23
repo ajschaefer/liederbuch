@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#101613">
+  <title>Weihnachtslieder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ansicht 1: die Liederliste mit Suche -->
+  <main id="ansicht-liste">
+    <h1>Weihnachtslieder</h1>
+    <input id="suche" type="search" placeholder="Lied suchen" aria-label="Lied suchen"
+           autocomplete="off" autocorrect="off" spellcheck="false">
+    <ul id="liste"></ul>
+    <p id="keine-treffer" hidden>Kein Lied gefunden. Versuch es mit einem anderen Wort.</p>
+  </main>
+
+  <!-- Ansicht 2: ein einzelnes Lied -->
+  <main id="ansicht-lied" hidden>
+    <a class="zurueck" href="#">‹ Alle Lieder</a>
+    <h1 id="lied-titel"></h1>
+    <div id="lied-text"></div>
+
+    <div class="leiste">
+      <div class="gruppe" role="group" aria-label="Tonart">
+        <button id="tiefer" type="button" aria-label="Einen Halbton tiefer">−</button>
+        <output id="tonart" aria-live="polite"></output>
+        <button id="hoeher" type="button" aria-label="Einen Halbton höher">+</button>
+        <button id="original" type="button" class="wort" aria-label="Tonart zurücksetzen">Original</button>
+      </div>
+      <div class="gruppe" role="group" aria-label="Schriftgröße">
+        <button id="kleiner" type="button" class="a-klein" aria-label="Schrift kleiner">A</button>
+        <button id="groesser" type="button" class="a-gross" aria-label="Schrift größer">A</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Reihenfolge wichtig: erst die Lieder und der Akkordrechner, dann die Bedienung -->
+  <script src="songs.js"></script>
+  <script src="chords.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

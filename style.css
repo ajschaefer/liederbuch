@@ -1,0 +1,118 @@
+/* Farben der App, immer dunkel. Zum Umfärben reichen diese Zeilen. */
+:root {
+  --grund: #101613;
+  --flaeche: #1d2622;
+  --schrift: #edf2ef;
+  --leise: #a0aea6;
+  --akkord: #7ddbad;
+  --linie: #303c36;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--grund);
+  color: var(--schrift);
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.35;
+}
+
+/* Abstände berücksichtigen die Kamera-Aussparung und den Strich unten am iPhone. */
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: calc(1rem + env(safe-area-inset-top)) calc(1rem + env(safe-area-inset-right))
+           2rem calc(1rem + env(safe-area-inset-left));
+}
+h1 { margin: 0 0 1rem; font-size: 1.6rem; line-height: 1.2; text-wrap: balance; }
+
+a, button { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 3px solid var(--akkord); outline-offset: 2px; }
+
+/* ---------- Liste ---------- */
+#suche {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 1rem;
+  border: 1px solid var(--linie);
+  border-radius: 10px;
+  background: var(--flaeche);
+  color: inherit;
+  font: inherit;
+  font-size: 1.05rem;
+}
+#liste { list-style: none; margin: .75rem 0 0; padding: 0; }
+#liste a {
+  display: flex;
+  align-items: center;
+  min-height: 52px;
+  padding: .5rem 0;
+  border-bottom: 1px solid var(--linie);
+  color: inherit;
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+#liste a:active { color: var(--akkord); }
+#keine-treffer { color: var(--leise); }
+
+/* ---------- Lied ---------- */
+#ansicht-lied { padding-bottom: calc(7rem + env(safe-area-inset-bottom)); }
+.zurueck {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: -.5rem;
+  color: var(--akkord);
+  text-decoration: none;
+}
+#lied-text section { margin-bottom: 1.6em; }
+
+/* Umgebrochene Zeilen rücken ein, damit man sieht, dass sie zusammengehören. */
+.zeile { padding-left: 1em; text-indent: -1em; margin-bottom: .3em; }
+.wort-text { white-space: nowrap; }
+.silbe { display: inline-block; text-indent: 0; }
+.akkord {
+  display: block;
+  padding-right: .3em;
+  color: var(--akkord);
+  font-size: .88em;
+  font-weight: 700;
+  line-height: 1.15;
+}
+.text { display: block; }
+
+/* ---------- Knopfleiste unten ---------- */
+.leiste {
+  position: fixed;
+  inset: auto 0 0;
+  display: flex;
+  justify-content: center;
+  gap: .6rem;
+  padding: .5rem .5rem calc(.5rem + env(safe-area-inset-bottom));
+  background: var(--grund);
+  border-top: 1px solid var(--linie);
+}
+.gruppe { display: flex; align-items: center; gap: .25rem; }
+.leiste button {
+  min-width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  background: var(--flaeche);
+  color: inherit;
+  font: inherit;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+.leiste button:active { background: var(--linie); }
+.leiste button:disabled { opacity: .4; cursor: default; }
+.leiste .wort { padding: 0 .6rem; font-size: .85rem; }
+.leiste .a-klein { font-size: .95rem; }
+.leiste .a-gross { font-size: 1.5rem; }
+#tonart { width: 2.6rem; text-align: center; }
+.tonart-name { display: block; font-weight: 700; line-height: 1.2; }
+.tonart-versatz { display: block; color: var(--leise); font-size: .72rem; }
