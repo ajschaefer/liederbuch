@@ -5,23 +5,31 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#101613">
-  <title>Weihnachtslieder</title>
+  <title>Liederbuch</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Ansicht 1: die Liederliste mit Suche -->
-  <main id="ansicht-liste">
-    <h1>Weihnachtslieder</h1>
+  <!-- Ansicht 1: die Startseite mit Suche und Kategorien -->
+  <main id="ansicht-start">
+    <h1>Liederbuch</h1>
     <input id="suche" type="search" placeholder="Lied suchen" aria-label="Lied suchen"
            autocomplete="off" autocorrect="off" spellcheck="false">
-    <ul id="liste"></ul>
+    <ul id="kategorien" class="liste"></ul>
+    <ul id="treffer" class="liste" hidden></ul>
     <p id="keine-treffer" hidden>Kein Lied gefunden. Versuch es mit einem anderen Wort.</p>
   </main>
 
-  <!-- Ansicht 2: ein einzelnes Lied -->
+  <!-- Ansicht 2: alle Lieder einer Kategorie -->
+  <main id="ansicht-liste" hidden>
+    <a class="zurueck" href="#">‹ Start</a>
+    <h1 id="listen-titel"></h1>
+    <ul id="liste" class="liste"></ul>
+  </main>
+
+  <!-- Ansicht 3: ein einzelnes Lied -->
   <main id="ansicht-lied" hidden>
-    <a class="zurueck" href="#">‹ Alle Lieder</a>
+    <a id="lied-zurueck" class="zurueck" href="#">‹ Start</a>
     <h1 id="lied-titel"></h1>
     <div id="lied-text"></div>
 

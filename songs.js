@@ -2,20 +2,29 @@
   DEIN LIEDERBUCH
   Nur in dieser Datei stehen Lieder. So ist ein Lied aufgebaut:
 
-    id      Kurzname ohne Leerzeichen und Umlaute, darf nur einmal vorkommen
-    titel   So steht das Lied in der Liste
-    tonart  Grundtonart, z. B. "G" oder "Am"
-    text    Der Liedtext zwischen zwei `-Zeichen
+    id         Kurzname ohne Leerzeichen und Umlaute, darf nur einmal vorkommen
+    titel      So steht das Lied in der Liste
+    kategorie  Die id einer Kategorie aus KATEGORIEN, z. B. "kinder"
+    tonart     Grundtonart, z. B. "G" oder "Am"
+    text       Der Liedtext zwischen zwei `-Zeichen
 
   Akkorde stehen in eckigen Klammern direkt vor der Silbe: Blät[G]ter
   Eine Leerzeile beginnt eine neue Strophe.
   Schreibweise deutsch: H7 (nicht B7), B (nicht Bb). Sonst C#, F#, Eb, Ab.
 */
+
+// Die Kategorien der Startseite, in dieser Reihenfolge. Neue einfach hier ergänzen.
+const KATEGORIEN = [
+  { id: "weihnachten", name: "Weihnachtslieder" },
+  { id: "kinder", name: "Kinderlieder" },
+];
+
 const LIEDER = [
 
   {
     id: "alle-jahre-wieder",
     titel: "Alle Jahre wieder",
+    kategorie: "weihnachten",
     tonart: "D",
     text: `
 [D]Alle Jahre wie[A7]der
@@ -38,6 +47,7 @@ const LIEDER = [
   {
     id: "am-weihnachtsbaum",
     titel: "Am Weihnachtsbaum die Lichter brennen",
+    kategorie: "weihnachten",
     tonart: "D",
     text: `
 [D]Am Weihnachtsbaum die Lichter brennen,
@@ -60,6 +70,7 @@ und wenden [A7]wieder sich und [D]gehn.
   {
     id: "der-christbaum",
     titel: "Der Christbaum ist der schönste Baum",
+    kategorie: "weihnachten",
     tonart: "G",
     text: `
 Der [G]Christbaum [D7]ist der [G]schönste Baum,
@@ -88,6 +99,7 @@ gern wohnt er dir im Herzen, im [D7]Her[G]zen.
   {
     id: "es-ist-ein-ros-entsprungen",
     titel: "Es ist ein Ros entsprungen",
+    kategorie: "weihnachten",
     tonart: "G",
     text: `
 [G]Es ist ein [C]Ros ent[G]sprungen
@@ -119,6 +131,7 @@ Wahr' [D]Mensch und [Em]wahrer [D]Gott,
   {
     id: "froehliche-weihnacht-ueberall",
     titel: "Fröhliche Weihnacht überall",
+    kategorie: "weihnachten",
     tonart: "G",
     text: `
 [G]Fröhliche Weihnacht überall
@@ -169,6 +182,7 @@ tönet durch die Lüfte [D7]froher [G]Schall.
   {
     id: "ihr-kinderlein-kommet",
     titel: "Ihr Kinderlein, kommet",
+    kategorie: "weihnachten",
     tonart: "D",
     text: `
 [D]Ihr Kinderlein, kommet, o [A7]kommet doch [D]all,
@@ -191,6 +205,7 @@ hoch [D]oben schwebt jubelnd der [A7]Engelein [D]Chor.
   {
     id: "jingle-bells",
     titel: "Jingle Bells",
+    kategorie: "weihnachten",
     tonart: "G",
     text: `
 [G]Dashing through the snow
@@ -234,6 +249,7 @@ in a [D7]one-horse open [G]sleigh!
   {
     id: "josef-lieber-josef-mein",
     titel: "Josef, lieber Josef mein",
+    kategorie: "weihnachten",
     tonart: "D",
     text: `
 [D]Josef, lieber Josef mein,
@@ -259,6 +275,7 @@ Eia! Eia!
   {
     id: "kling-gloeckchen",
     titel: "Kling, Glöckchen, klingelingeling",
+    kategorie: "weihnachten",
     tonart: "D",
     text: `
 [D]Kling, Glöckchen, klingelingeling,
@@ -293,6 +310,7 @@ macht mir auf das Stüb[D]chen,
   {
     id: "kommet-ihr-hirten",
     titel: "Kommet, ihr Hirten",
+    kategorie: "weihnachten",
     tonart: "G",
     text: `
 [G]Kommet, ihr Hirten, ihr Männer [D7]und [G]Fraun,
@@ -318,6 +336,7 @@ Nun soll es werden Friede auf [D7]Erden,
   {
     id: "lasst-uns-froh-und-munter-sein",
     titel: "Lasst uns froh und munter sein",
+    kategorie: "weihnachten",
     tonart: "D",
     text: `
 [D]Lasst uns froh und munter sein
@@ -343,6 +362,7 @@ Bald ist Nikolausa[A7]bend da,
   {
     id: "leise-rieselt-der-schnee",
     titel: "Leise rieselt der Schnee",
+    kategorie: "weihnachten",
     tonart: "G",
     text: `
 [G]Leise rieselt der Schnee,
@@ -365,6 +385,7 @@ Bald ist Nikolausa[A7]bend da,
   {
     id: "macht-hoch-die-tuer",
     titel: "Macht hoch die Tür",
+    kategorie: "weihnachten",
     tonart: "D",
     text: `
 [D]Macht hoch die Tür, die Tor macht [A7]weit;
@@ -399,6 +420,7 @@ sei [G]ewig [A7]Preis und [D]Ehr.
   {
     id: "morgen-kommt-der-weihnachtsmann",
     titel: "Morgen kommt der Weihnachtsmann",
+    kategorie: "weihnachten",
     tonart: "D",
     text: `
 [D]Morgen kommt der [G]Weihnachts[D]mann,
@@ -427,6 +449,7 @@ Kinder, [G]Vater [D]und Ma[A7]ma,
   {
     id: "morgen-kinder-wirds-was-geben",
     titel: "Morgen, Kinder, wird's was geben",
+    kategorie: "weihnachten",
     tonart: "G",
     text: `
 [G]Morgen, Kinder, [D7]wird's was [G]geben,
@@ -455,6 +478,7 @@ ist der [C]ganzen [D7]Lust nicht [G]wert.
   {
     id: "o-du-froehliche",
     titel: "O du fröhliche",
+    kategorie: "weihnachten",
     tonart: "D",
     text: `
 [D]O [G]du [D]fröhliche, o [G]du [D]selige,
@@ -477,6 +501,7 @@ gnaden[E7]bringende [A]Weih[E7]nachts[A]zeit!
   {
     id: "o-tannenbaum",
     titel: "O Tannenbaum",
+    kategorie: "weihnachten",
     tonart: "G",
     text: `
 O [G]Tannenbaum, o Tannenbaum,
@@ -505,6 +530,7 @@ dein [D7]Kleid will mich was leh[G]ren.
   {
     id: "schneefloeckchen-weissroeckchen",
     titel: "Schneeflöckchen, Weißröckchen",
+    kategorie: "weihnachten",
     tonart: "D",
     text: `
 Schnee[D]flöckchen, Weiß[A7]röckchen,
@@ -527,6 +553,7 @@ und [D]werfen [A7]den [D]Ball.
   {
     id: "stille-nacht",
     titel: "Stille Nacht",
+    kategorie: "weihnachten",
     tonart: "A",
     text: `
 [A]Stille Nacht, heilige Nacht!
@@ -555,6 +582,7 @@ Christ, in [E7]deiner Ge[A]burt.
   {
     id: "still-still-still",
     titel: "Still, still, still, weil's Kindlein schlafen will",
+    kategorie: "weihnachten",
     tonart: "D",
     text: `
 [D]Still, still, still, weil's [A7]Kindlein schlafen [D]will.
@@ -577,6 +605,7 @@ Gott [A7]hat den Himmels[D]thron verlassen
   {
     id: "suesser-die-glocken-nie-klingen",
     titel: "Süßer die Glocken nie klingen",
+    kategorie: "weihnachten",
     tonart: "D",
     text: `
 [D]Süßer die Glocken nie [A7]klingen
@@ -611,6 +640,7 @@ alle auf[D]jauchzen mit einem Ge[A7]sang!
   {
     id: "vom-himmel-hoch",
     titel: "Vom Himmel hoch, da komm ich her",
+    kategorie: "weihnachten",
     tonart: "D",
     text: `
 [D]Vom [A7]Himmel hoch, da [G]komm [A7]ich [D]her,
@@ -627,6 +657,144 @@ ein [G]Kinde[A7]lein so [G]zart und [A7]fein,
 und mit den Hirten [A7]gehn hi[D]nein,
 zu [G]sehn, was [A7]Gott uns [G]hat be[A7]schert,
 [D]mit [A7]seinem [D]lie[G]ben Sohn [A7]ver[D]ehrt.
+`
+  },
+
+  {
+    id: "alle-meine-entchen",
+    titel: "Alle meine Entchen",
+    kategorie: "kinder",
+    tonart: "D",
+    text: `
+[D]Alle meine Entchen
+[G]schwimmen auf dem [D]See,
+[G]schwimmen auf dem [D]See,
+[A7]Köpfchen in das [D]Wasser,
+[A7]Schwänzchen in die [D]Höh'.
+
+[D]Alle meine Täubchen
+[G]gurren auf dem [D]Dach,
+[G]gurren auf dem [D]Dach,
+[A7]fliegt eins in die [D]Lüfte,
+[A7]fliegen alle [D]nach.
+
+[D]Alle meine Hühner
+[G]scharren in dem [D]Stroh,
+[G]scharren in dem [D]Stroh,
+[A7]finden sie ein [D]Körnchen,
+[A7]sind sie alle [D]froh.
+`
+  },
+
+  {
+    id: "alle-voegel-sind-schon-da",
+    titel: "Alle Vögel sind schon da",
+    kategorie: "kinder",
+    tonart: "D",
+    text: `
+[D]Alle Vögel [G]sind schon [D]da,
+[G]alle [D]Vögel, [A7]al[D]le.
+Welch ein [A7]Singen, [D]Musi[A7]ziern,
+[D]Pfeifen, [A7]Zwitschern, [D]Tiri[A7]liern!
+[D]Frühling will nun [G]einmar[D]schiern,
+[G]kommt mit [D]Sang und [A7]Schal[D]le.
+
+[D]Wie sie alle [G]lustig [D]sind,
+[G]flink und [D]froh sich [A7]re[D]gen!
+Amsel, [A7]Drossel, [D]Fink und [A7]Star
+[D]und die [A7]ganze [D]Vogel[A7]schar
+[D]wünschen dir ein [G]frohes [D]Jahr,
+[G]lauter [D]Heil und [A7]Se[D]gen.
+
+[D]Was sie uns ver[G]künden [D]nun,
+[G]nehmen [D]wir zu [A7]Her[D]zen:
+Wir auch [A7]wollen [D]lustig [A7]sein,
+[D]lustig [A7]wie die [D]Vöge[A7]lein,
+[D]hier und dort, feld[G]aus, feld[D]ein,
+[G]singen, [D]springen, [A7]scher[D]zen.
+`
+  },
+
+  {
+    id: "bruder-jakob",
+    titel: "Bruder Jakob",
+    kategorie: "kinder",
+    tonart: "D",
+    text: `
+[D]Bruder Jakob, Bruder Jakob,
+schläfst du noch? Schläfst du noch?
+Hörst du nicht die Glocken?
+Hörst du nicht die Glocken?
+Ding [A7]dang [D]dong, ding [A7]dang [D]dong!
+`
+  },
+
+  {
+    id: "haenschen-klein",
+    titel: "Hänschen klein",
+    kategorie: "kinder",
+    tonart: "G",
+    text: `
+[G]Hänschen klein [D7]ging allein
+[G]in die weite Welt hinein,
+Stock und Hut [D7]steht ihm gut,
+[G]ist gar [D7]wohlge[G]mut.
+[D7]Aber Mutter weinet sehr,
+[G]hat ja nun kein Hänschen mehr.
+Da besinnt [D7]sich das Kind,
+[G]läuft nach [D7]Haus ge[G]schwind.
+`
+  },
+
+  {
+    id: "kuckuck-kuckuck-rufts-aus-dem-wald",
+    titel: "Kuckuck, Kuckuck, ruft's aus dem Wald",
+    kategorie: "kinder",
+    tonart: "G",
+    text: `
+[G]Kuckuck, Kuckuck, [D7]ruft's aus dem [G]Wald.
+[D7]Lasset uns singen,
+[G]tanzen und springen!
+Frühling, Frühling [D7]wird es nun [G]bald.
+
+[G]Kuckuck, Kuckuck [D7]lässt nicht sein [G]Schrei'n:
+[D7]Komm in die Felder,
+[G]Wiesen und Wälder!
+Frühling, Frühling, [D7]stelle dich [G]ein!
+
+[G]Kuckuck, Kuckuck, [D7]trefflicher [G]Held!
+[D7]Was du gesungen,
+[G]ist dir gelungen:
+Winter, Winter [D7]räumet das [G]Feld.
+`
+  },
+
+  {
+    id: "summ-summ-summ",
+    titel: "Summ, summ, summ",
+    kategorie: "kinder",
+    tonart: "G",
+    text: `
+[G]Summ, [D7]summ, [G]summ!
+[D7]Bienchen, summ he[G]rum!
+Ei, wir tun dir [D7]nichts zuleide,
+[G]flieg nun aus in [D7]Wald und Heide!
+[G]Summ, [D7]summ, [G]summ!
+[D7]Bienchen, summ he[G]rum!
+
+[G]Summ, [D7]summ, [G]summ!
+[D7]Bienchen, summ he[G]rum!
+Such in Blumen, [D7]such in Blümchen
+[G]dir ein Tröpfchen, [D7]dir ein Krümchen!
+[G]Summ, [D7]summ, [G]summ!
+[D7]Bienchen, summ he[G]rum!
+
+[G]Summ, [D7]summ, [G]summ!
+[D7]Bienchen, summ he[G]rum!
+Kehre heim mit [D7]reicher Habe,
+[G]bau uns manche [D7]volle Wabe!
+[G]Summ, [D7]summ, [G]summ!
+[D7]Bienchen, summ he[G]rum!
 `
   },
 

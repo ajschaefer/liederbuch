@@ -23,7 +23,7 @@ function merken() {
   } catch { /* Ohne Speicher läuft die App trotzdem, sie merkt sich nur nichts */ }
 }
 
-// ---------- Liederliste und Suche ----------
+// ---------- Startseite, Suche und Listen ----------
 
 // Macht "Fröhliche", "froehliche" und "frohliche" für die Suche vergleichbar.
 function vereinfache(text) {
@@ -38,21 +38,48 @@ function vereinfache(text) {
 
 const suchtexte = new Map(LIEDER.map((lied) => [lied, vereinfache(lied.titel + " " + lied.text)]));
 
-function zeigeListe() {
-  const gesucht = vereinfache($("suche").value);
-  const treffer = LIEDER
-    .filter((lied) => suchtexte.get(lied).includes(gesucht))
-    .sort((a, b) => a.titel.localeCompare(b.titel, "de"));
+// "Alle Lieder" steht immer oben, danach folgen die Kategorien aus songs.js.
+const LISTEN = [
+  { id: "alle", name: "Alle Lieder", lieder: LIEDER },
+  ...KATEGORIEN.map((kategorie) => ({
+    ...kategorie,
+    lieder: LIEDER.filter((lied) => lied.kategorie === kategorie.id),
+  })),
+];
 
-  $("liste").replaceChildren(...treffer.map((lied) => {
-    const link = document.createElement("a");
-    link.href = "#lied/" + lied.id;
-    link.textContent = lied.titel;
-    const zeile = document.createElement("li");
-    zeile.append(link);
-    return zeile;
-  }));
-  $("keine-treffer").hidden = treffer.length > 0;
+function baueEintrag(ziel, text, anzahl) {
+  const link = document.createElement("a");
+  link.href = ziel;
+  link.append(element("name", text));
+  if (anzahl !== undefined) link.append(element("anzahl", anzahl));
+  const zeile = document.createElement("li");
+  zeile.append(link);
+  return zeile;
+}
+
+function baueLiederliste(lieder) {
+  return [...lieder]
+    .sort((a, b) => a.titel.localeCompare(b.titel, "de"))
+    .map((lied) => baueEintrag("#lied/" + lied.id, lied.titel));
+}
+
+// Ohne Suchwort zeigt die Startseite die Kategorien, mit Suchwort die Treffer aus allen Liedern.
+function zeigeStart() {
+  const gesucht = vereinfache($("suche").value);
+  const treffer = gesucht ? LIEDER.filter((lied) => suchtexte.get(lied).includes(gesucht)) : [];
+
+  $("kategorien").replaceChildren(...LISTEN.map((liste) =>
+    baueEintrag("#liste/" + liste.id, liste.name, liste.lieder.length)));
+  $("treffer").replaceChildren(...baueLiederliste(treffer));
+
+  $("kategorien").hidden = gesucht !== "";
+  $("treffer").hidden = gesucht === "";
+  $("keine-treffer").hidden = gesucht === "" || treffer.length > 0;
+}
+
+function zeigeListe(liste) {
+  $("listen-titel").textContent = liste.name;
+  $("liste").replaceChildren(...baueLiederliste(liste.lieder));
 }
 
 // ---------- Ein Lied anzeigen ----------
@@ -124,27 +151,51 @@ function aendereSchrift(schritt) {
   zeigeLied();
 }
 
-// ---------- Zwischen Liste und Lied wechseln ----------
+// ---------- Zwischen den Ansichten wechseln ----------
 
-// Die Adresse bestimmt die Ansicht. Dadurch klappt auch die Zurück-Geste am Handy.
-let listenPosition = 0;
+// Die Adresse bestimmt die Ansicht, dadurch klappt auch die Zurück-Geste am Handy:
+//   #liste/kinder    eine Kategorie
+//   #lied/kurzname   ein Lied
+//   alles andere     die Startseite
+let herkunft = { ziel: "#", name: "Start" }; // dorthin führt "Zurück" aus einem Lied
+const positionen = {}; // wie weit jede Liste gescrollt war
 
 function zeigeAnsicht() {
-  const id = location.hash.replace("#lied/", "");
-  aktuellesLied = LIEDER.find((lied) => lied.id === id) || null;
+  const [art, id] = location.hash.slice(1).split("/");
+  const liste = art === "liste" ? LISTEN.find((eintrag) => eintrag.id === id) : null;
+  aktuellesLied = (art === "lied" && LIEDER.find((lied) => lied.id === id)) || null;
 
-  $("ansicht-liste").hidden = aktuellesLied !== null;
-  $("ansicht-lied").hidden = aktuellesLied === null;
-  document.title = aktuellesLied ? aktuellesLied.titel : "Weihnachtslieder";
+  $("ansicht-start").hidden = Boolean(liste || aktuellesLied);
+  $("ansicht-liste").hidden = !liste;
+  $("ansicht-lied").hidden = !aktuellesLied;
+  document.title = aktuellesLied ? aktuellesLied.titel : liste ? liste.name : "Liederbuch";
 
-  if (aktuellesLied) zeigeLied();
-  window.scrollTo(0, aktuellesLied ? 0 : listenPosition);
+  if (aktuellesLied) {
+    $("lied-zurueck").href = herkunft.ziel;
+    $("lied-zurueck").textContent = "‹ " + herkunft.name;
+    zeigeLied();
+  } else if (liste) {
+    herkunft = { ziel: location.hash, name: liste.name };
+    zeigeListe(liste);
+  } else {
+    herkunft = { ziel: "#", name: "Start" };
+    zeigeStart();
+  }
+  window.scrollTo(0, aktuellesLied ? 0 : positionen[herkunft.ziel] || 0);
+}
+
+// Beim Antippen eines Eintrags die Stelle merken. Eine neu geöffnete Kategorie beginnt oben.
+function merkePosition(ereignis) {
+  const link = ereignis.target.closest("a");
+  if (!link) return;
+  positionen[herkunft.ziel] = window.scrollY;
+  delete positionen[link.hash];
 }
 
 // ---------- Knöpfe verbinden ----------
 
-$("suche").addEventListener("input", zeigeListe);
-$("liste").addEventListener("click", () => { listenPosition = window.scrollY; });
+$("suche").addEventListener("input", zeigeStart);
+for (const id of ["kategorien", "treffer", "liste"]) $(id).addEventListener("click", merkePosition);
 $("tiefer").addEventListener("click", () => aendereTonart(-1));
 $("hoeher").addEventListener("click", () => aendereTonart(1));
 $("original").addEventListener("click", () => setzeTonart(0));
@@ -152,5 +203,4 @@ $("kleiner").addEventListener("click", () => aendereSchrift(-SCHRIFT.schritt));
 $("groesser").addEventListener("click", () => aendereSchrift(SCHRIFT.schritt));
 window.addEventListener("hashchange", zeigeAnsicht);
 
-zeigeListe();
 zeigeAnsicht();
