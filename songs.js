@@ -798,4 +798,155 @@ Kehre heim mit [D7]reicher Habe,
 `
   },
 
+  {
+    id: "der-kuckuck-und-der-esel",
+    titel: "Der Kuckuck und der Esel",
+    kategorie: "kinder",
+    tonart: "D",
+    text: `
+[D]Der Kuckuck und der [A7]Esel,
+die hatten großen [D]Streit,
+wer wohl am besten [A7]sänge,
+wer wohl am besten [D]sänge
+zur schönen Maienzeit,
+zur schönen [A7]Maien[D]zeit.
+
+[D]Der Kuckuck sprach: „Das [A7]kann ich!“
+und fing gleich an zu [D]schrein.
+„Ich aber kann es [A7]besser,
+ich aber kann es [D]besser!“,
+fiel gleich der Esel ein,
+fiel gleich der [A7]Esel [D]ein.
+
+[D]Das klang so schön und [A7]lieblich,
+so schön von fern und [D]nah.
+Sie sangen alle [A7]beide,
+sie sangen alle [D]beide:
+Kuckuck, kuckuck, i-a,
+kuckuck, kuck[A7]uck, i-[D]a!
+`
+  },
+
+  {
+    id: "der-mond-ist-aufgegangen",
+    titel: "Der Mond ist aufgegangen",
+    kategorie: "kinder",
+    tonart: "D",
+    text: `
+[D]Der [A7]Mond ist aufgegan[D]gen,
+die goldnen [G]Sternlein [A7]pran[D]gen
+am Himmel [A7]hell und klar.
+[D]Der [A7]Wald steht schwarz und schwei[D]get,
+und aus den [G]Wiesen [A7]stei[D]get
+der weiße [G]Nebel [A7]wunder[D]bar.
+
+[D]Wie [A7]ist die Welt so stil[D]le
+und in der [G]Dämmrung [A7]Hül[D]le
+so traulich [A7]und so hold
+[D]als [A7]eine stille Kam[D]mer,
+wo ihr des [G]Tages [A7]Jam[D]mer
+verschlafen [G]und ver[A7]gessen [D]sollt.
+
+[D]Seht [A7]ihr den Mond dort ste[D]hen?
+Er ist nur [G]halb zu [A7]se[D]hen
+und ist doch [A7]rund und schön.
+[D]So [A7]sind wohl manche Sa[D]chen,
+die wir ge[G]trost be[A7]la[D]chen,
+weil unsre [G]Augen [A7]sie nicht [D]sehn.
+`
+  },
+
+  {
+    id: "fuchs-du-hast-die-gans-gestohlen",
+    titel: "Fuchs, du hast die Gans gestohlen",
+    kategorie: "kinder",
+    tonart: "D",
+    text: `
+[D]Fuchs, du hast die Gans gestohlen,
+[G]gib sie wieder [D]her,
+[G]gib sie wieder [D]her!
+[A7]Sonst wird dich der [D]Jäger holen
+[A7]mit dem Schießge[D]wehr,
+[A7]sonst wird dich der [D]Jäger holen
+[A7]mit dem Schießge[D]wehr.
+
+[D]Seine große, lange Flinte
+[G]schießt auf dich den [D]Schrot,
+[G]schießt auf dich den [D]Schrot,
+[A7]dass dich färbt die [D]rote Tinte
+[A7]und dann bist du [D]tot,
+[A7]dass dich färbt die [D]rote Tinte
+[A7]und dann bist du [D]tot.
+
+[D]Liebes Füchslein, lass dir raten,
+[G]sei doch nur kein [D]Dieb,
+[G]sei doch nur kein [D]Dieb!
+[A7]Nimm, du brauchst nicht [D]Gänsebraten,
+[A7]mit der Maus vor[D]lieb,
+[A7]nimm, du brauchst nicht [D]Gänsebraten,
+[A7]mit der Maus vor[D]lieb.
+`
+  },
+
+  {
+    id: "schlaf-kindlein-schlaf",
+    titel: "Schlaf, Kindlein, schlaf",
+    kategorie: "kinder",
+    tonart: "D",
+    text: `
+[D]Schlaf, [A7]Kindlein, [D]schlaf,
+der Vater [A7]hüt't die [D]Schaf,
+die [A7]Mutter schüttelt's [D]Bäumelein,
+da [A7]fällt herab ein [D]Träumelein.
+[A7]Schlaf, Kindlein, [D]schlaf!
+
+[D]Schlaf, [A7]Kindlein, [D]schlaf,
+am Himmel [A7]ziehn die [D]Schaf,
+die [A7]Sternlein sind die [D]Lämmerlein,
+der [A7]Mond, der ist das [D]Schäferlein.
+[A7]Schlaf, Kindlein, [D]schlaf!
+
+[D]Schlaf, [A7]Kindlein, [D]schlaf,
+so schenk ich [A7]dir ein [D]Schaf
+mit [A7]einer goldnen [D]Schelle fein,
+das [A7]soll dein Spielge[D]selle sein.
+[A7]Schlaf, Kindlein, [D]schlaf!
+`
+  },
+
+  {
+    id: "weisst-du-wie-viel-sternlein-stehen",
+    titel: "Weißt du, wie viel Sternlein stehen",
+    kategorie: "kinder",
+    tonart: "D",
+    text: `
+[D]Weißt du, wie viel [A7]Sternlein [D]stehen
+an dem [A7]blauen Himmels[D]zelt?
+Weißt du, wie viel [A7]Wolken [D]gehen
+weithin [A7]über alle [D]Welt?
+Gott der [A7]Herr hat sie ge[D]zählet,
+dass ihm [A7]auch nicht eines [D]fehlet
+an der ganzen [A7]großen [D]Zahl,
+an der [A7]ganzen großen [D]Zahl.
+
+[D]Weißt du, wie viel [A7]Mücklein [D]spielen
+in der [A7]heißen Sonnen[D]glut,
+wie viel Fischlein [A7]auch sich [D]kühlen
+in der [A7]hellen Wasser[D]flut?
+Gott der [A7]Herr rief sie mit [D]Namen,
+dass sie [A7]all ins Leben [D]kamen,
+dass sie nun so [A7]fröhlich [D]sind,
+dass sie [A7]nun so fröhlich [D]sind.
+
+[D]Weißt du, wie viel [A7]Kinder [D]frühe
+stehn aus [A7]ihren Bettlein [D]auf,
+dass sie ohne [A7]Sorg und [D]Mühe
+fröhlich [A7]sind im Tages[D]lauf?
+Gott im [A7]Himmel hat an [D]allen
+seine [A7]Lust, sein Wohlge[D]fallen,
+kennt auch dich und [A7]hat dich [D]lieb,
+kennt auch [A7]dich und hat dich [D]lieb.
+`
+  },
+
 ];
