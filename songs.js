@@ -24,6 +24,8 @@
 const KATEGORIEN = [
   { id: "weihnachten", name: "Weihnachtslieder" },
   { id: "kinder", name: "Kinderlieder" },
+  { id: "volk", name: "Volkslieder" },
+  { id: "folk", name: "Folk & Gospel" },
   { id: "pop", name: "Pop & Rock" },
 ];
 
@@ -1100,6 +1102,1592 @@ Em C G D
 
 Refrain:
 Em C G D
+`
+  },
+
+  {
+    id: "ade-zur-guten-nacht",
+    titel: "Ade zur guten Nacht",
+    kategorie: "volk",
+    tonart: "D",
+    text: `
+[D]Ade [A7]zur [D]guten Nacht,
+jetzt wird [G]der [D]Schluss gemacht,
+dass ich muss [A7]schei[D]den.
+Im Sommer, da [G]wächst der Klee,
+im [A7]Winter, da [D]schneit’s den Schnee,
+da komm ich [A7]wie[D]der.
+
+[D]Es trau[A7]ern [D]Berg und Tal,
+wo ich [G]viel [D]tausendmal
+bin drüber [A7]gan[D]gen.
+Das hat deine [G]Schönheit gemacht,
+die [A7]hat mich zum [D]Lieben gebracht
+mit großem Ver[A7]lan[D]gen.
+
+[D]Das Brünn[A7]lein [D]rinnt und rauscht
+wohl dort [G]am [D]Holderstrauch,
+wo wir ge[A7]ses[D]sen.
+Wie manchen [G]Glockenschlag,
+da [A7]Herz bei [D]Herzen lag,
+das hast du ver[A7]ges[D]sen.
+`
+  },
+
+  {
+    id: "am-brunnen-vor-dem-tore",
+    titel: "Am Brunnen vor dem Tore",
+    kategorie: "volk",
+    tonart: "D",
+    text: `
+[D]Am Brunnen vor dem Tore,
+da steht ein [A7]Linden[D]baum;
+ich träumt’ in seinem Schatten
+so manchen [A7]süßen [D]Traum.
+Ich [A7]schnitt in seine [D]Rinde
+so [A7]manches liebe [D]Wort;
+es zog in Freud und [G]Leide
+zu [D]ihm mich [A7]immer [D]fort.
+
+[D]Ich musst’ auch heute wandern
+vorbei in [A7]tiefer [D]Nacht,
+da hab ich noch im Dunkel
+die Augen [A7]zuge[D]macht.
+Und [A7]seine Zweige [D]rauschten,
+als [A7]riefen sie mir [D]zu:
+Komm her zu mir, Ge[G]selle,
+hier [D]findst du [A7]deine [D]Ruh!
+
+[D]Die kalten Winde bliesen
+mir grad ins [A7]Ange[D]sicht;
+der Hut flog mir vom Kopfe,
+ich wende[A7]te mich [D]nicht.
+Nun [A7]bin ich manche [D]Stunde
+ent[A7]fernt von jenem [D]Ort,
+und immer hör ich’s [G]rauschen:
+Du [D]fändest [A7]Ruhe [D]dort!
+`
+  },
+
+  {
+    id: "bunt-sind-schon-die-waelder",
+    titel: "Bunt sind schon die Wälder",
+    kategorie: "volk",
+    tonart: "G",
+    text: `
+[G]Bunt sind schon die [D7]Wäl[G]der,
+gelb die Stoppel[D7]fel[G]der,
+[Am]und der [A7]Herbst be[D]ginnt.
+[G]Rote [Em]Blätter [C]fallen,
+[Am]graue Nebel [D]wallen,
+[G]kühler [D7]weht der [G]Wind.
+
+[G]Wie die volle [D7]Trau[G]be
+aus dem Reben[D7]lau[G]be
+[Am]purpur[A7]farbig [D]strahlt!
+[G]Am Ge[Em]länder [C]reifen
+[Am]Pfirsiche, mit [D]Streifen
+[G]rot und [D7]weiß be[G]malt.
+
+[G]Flinke Träger [D7]sprin[G]gen,
+und die Mädchen [D7]sin[G]gen,
+[Am]alles [A7]jubelt [D]froh!
+[G]Bunte [Em]Bänder [C]schweben
+[Am]zwischen hohen [D]Reben
+[G]auf dem [D7]Hut von [G]Stroh.
+`
+  },
+
+  {
+    id: "das-wandern-ist-des-muellers-lust",
+    titel: "Das Wandern ist des Müllers Lust",
+    kategorie: "volk",
+    tonart: "G",
+    text: `
+[G]Das Wandern ist des Müllers Lust,
+das Wandern ist des Müllers Lust,
+das [D7]Wan[G]dern!
+Das [D7]muss ein schlechter Müller sein,
+dem niemals fiel das Wandern ein,
+dem [C]niemals fiel das [G]Wandern ein,
+das [D7]Wandern, [G]Wandern, Wandern,
+das Wandern, das [D7]Wan[G]dern!
+
+[G]Vom Wasser haben wir’s gelernt,
+vom Wasser haben wir’s gelernt,
+vom [D7]Was[G]ser!
+Das [D7]hat nicht Rast bei Tag und Nacht,
+ist stets auf Wanderschaft bedacht,
+ist [C]stets auf Wander[G]schaft bedacht,
+das [D7]Wasser, [G]Wasser, Wasser,
+das Wasser, das [D7]Was[G]ser!
+
+[G]O Wandern, Wandern, meine Lust,
+o Wandern, Wandern, meine Lust,
+o [D7]Wan[G]dern!
+Herr [D7]Meister und Frau Meisterin,
+lasst mich in Frieden weiter ziehn,
+lasst [C]mich in Frieden [G]weiter ziehn
+und [D7]wandern, [G]wandern, wandern,
+und wandern, und [D7]wan[G]dern!
+`
+  },
+
+  {
+    id: "der-mai-ist-gekommen",
+    titel: "Der Mai ist gekommen",
+    kategorie: "volk",
+    tonart: "D",
+    text: `
+[D]Der Mai ist ge[G]kommen, die [A7]Bäume schlagen [D]aus,
+da bleibe, wer [G]Lust hat, mit [A7]Sorgen zu [D]Haus;
+wie die [A]Wolken dort [E7]wandern am [A]himmli[E7]schen [A]Zelt,
+so [D]steht auch mir der [G]Sinn in die [A7]weite, weite [D]Welt.
+
+[D]Herr Vater, Frau [G]Mutter, dass [A7]Gott euch be[D]hüt!
+Wer weiß, wo in der [G]Ferne mein [A7]Glück mir noch [D]blüht?
+Es gibt so [A]manche Straße, da [E7]nimmer [A]ich [E7]mar[A]schiert,
+es [D]gibt so manchen [G]Wein, den ich [A7]nimmer noch pro[D]biert.
+`
+  },
+
+  {
+    id: "die-gedanken-sind-frei",
+    titel: "Die Gedanken sind frei",
+    kategorie: "volk",
+    tonart: "G",
+    text: `
+[G]Die Gedanken sind frei,
+wer [D7]kann sie er[G]raten?
+Sie fliegen vorbei
+wie [D7]nächtliche [G]Schatten.
+Kein [D7]Mensch kann sie [G]wissen,
+kein [D7]Jäger sie [G]schießen.
+Es [C]bleibet da[G]bei:
+Die Ge[D7]danken sind [G]frei.
+
+[G]Ich denke, was ich will
+und [D7]was mich be[G]glücket,
+doch alles in der Still
+und [D7]wie es sich [G]schicket.
+Mein [D7]Wunsch und Be[G]gehren
+kann [D7]niemand ver[G]wehren.
+Es [C]bleibet da[G]bei:
+Die Ge[D7]danken sind [G]frei.
+
+[G]Und sperrt man mich ein
+im [D7]finsteren [G]Kerker,
+das alles sind rein
+ver[D7]gebliche [G]Werke;
+denn [D7]meine Ge[G]danken
+zer[D7]reißen die [G]Schranken
+und [C]Mauern ent[G]zwei:
+Die Ge[D7]danken sind [G]frei.
+`
+  },
+
+  {
+    id: "du-du-liegst-mir-im-herzen",
+    titel: "Du, du liegst mir im Herzen",
+    kategorie: "volk",
+    tonart: "G",
+    text: `
+[G]Du, du liegst mir im [D7]Herzen,
+du, du liegst mir im [G]Sinn.
+Du, du machst mir viel [D7]Schmerzen,
+weißt nicht, wie gut ich dir [G]bin.
+Ja, ja, [C]ja, ja,
+[G]weißt nicht, wie [D7]gut ich dir [G]bin.
+
+[G]So, so wie ich dich [D7]liebe,
+so, so liebe auch [G]mich.
+Die, die zärtlichsten [D7]Triebe
+fühle ich ewig für [G]dich.
+Ja, ja, [C]ja, ja,
+[G]fühle ich [D7]ewig für [G]dich.
+
+[G]Doch, doch darf ich dir [D7]trauen,
+dir, dir mit leichtem [G]Sinn?
+Du, du kannst auf mich [D7]bauen,
+weißt ja, wie gut ich dir [G]bin!
+Ja, ja, [C]ja, ja,
+[G]weißt ja, wie [D7]gut ich dir [G]bin!
+`
+  },
+
+  {
+    id: "es-waren-zwei-koenigskinder",
+    titel: "Es waren zwei Königskinder",
+    kategorie: "volk",
+    tonart: "G",
+    text: `
+[G]Es waren zwei Königs[D7]kinder,
+die hatten einander so [G]lieb,
+sie konnten bei[D7]sammen nicht [G]kommen,
+das [Em]Wasser war viel zu [G]tief,
+das Wasser war [D7]viel zu [G]tief.
+
+[G]Ach Liebster, könntest du [D7]schwimmen,
+so schwimm doch herüber zu [G]mir!
+Drei Kerzen will [D7]ich an[G]zünden,
+und die [Em]solln leuchten zu [G]dir,
+und die solln [D7]leuchten zu [G]dir.
+
+[G]Das hört ein falsches [D7]Nönnchen,
+die tat, als wenn sie [G]schlief;
+sie tät die [D7]Kerzlein aus[G]löschen,
+der [Em]Jüngling ertrank so [G]tief,
+der Jüngling er[D7]trank so [G]tief.
+`
+  },
+
+  {
+    id: "ich-weiss-nicht-was-soll-es-bedeuten",
+    titel: "Ich weiß nicht, was soll es bedeuten (Loreley)",
+    kategorie: "volk",
+    tonart: "G",
+    text: `
+[G]Ich weiß nicht, was soll es be[C]deu[G]ten,
+dass [D7]ich so traurig [G]bin;
+ein Märchen aus alten [C]Zei[G]ten,
+das [D7]kommt mir nicht aus dem [G]Sinn.
+Die [D7]Luft ist kühl und es [G]dunkelt,
+und [A7]ruhig fließt der [D]Rhein;
+der [G]Gipfel des Berges [C]fun[G]kelt
+im [D7]Abendsonnen[G]schein.
+
+[G]Die schönste Jungfrau [C]sit[G]zet
+dort [D7]oben wunder[G]bar;
+ihr goldnes Geschmeide [C]blit[G]zet,
+sie [D7]kämmt ihr goldnes [G]Haar.
+Sie [D7]kämmt es mit goldnem [G]Kamme
+und [A7]singt ein Lied da[D]bei;
+das [G]hat eine wunder[C]sa[G]me,
+ge[D7]waltige Melo[G]dei.
+
+[G]Den Schiffer im kleinen [C]Schif[G]fe
+er[D7]greift es mit wildem [G]Weh;
+er schaut nicht die Felsen[C]rif[G]fe,
+er [D7]schaut nur hinauf in die [G]Höh.
+Ich [D7]glaube, die Wellen ver[G]schlingen
+am [A7]Ende Schiffer und [D]Kahn;
+und [G]das hat mit ihrem [C]Sin[G]gen
+die [D7]Lorelei ge[G]tan.
+`
+  },
+
+  {
+    id: "kein-schoener-land",
+    titel: "Kein schöner Land in dieser Zeit",
+    kategorie: "volk",
+    tonart: "D",
+    text: `
+[D]Kein schöner Land in dieser [A7]Zeit
+als hier das [D]unsre weit und [A7]breit,
+wo wir uns [D]finden wohl unter [A7]Linden
+zur Abend[D]zeit,
+wo wir uns finden wohl unter [A7]Linden
+zur Abend[D]zeit.
+
+[D]Da haben wir so manche [A7]Stund
+gesessen [D]da in frohem [A7]Rund
+und taten [D]singen; die Lieder [A7]klingen
+im Eichen[D]grund,
+und taten singen; die Lieder [A7]klingen
+im Eichen[D]grund.
+
+[D]Dass wir uns hier in diesem [A7]Tal
+noch treffen [D]so viel hundert[A7]mal:
+Gott mag es [D]schenken, Gott mag es [A7]lenken,
+der hat die [D]Gnad,
+Gott mag es schenken, Gott mag es [A7]lenken,
+der hat die [D]Gnad.
+`
+  },
+
+  {
+    id: "wenn-ich-ein-voeglein-waer",
+    titel: "Wenn ich ein Vöglein wär",
+    kategorie: "volk",
+    tonart: "G",
+    text: `
+[G]Wenn ich ein Vöglein wär
+und auch zwei Flügel hätt,
+flög ich zu [D]dir.
+[D7]Weil’s aber [G]nicht kann sein,
+[D7]weil’s aber [G]nicht kann sein,
+[D7]bleib ich all[G]hier.
+
+[G]Bin ich gleich weit von dir,
+bin ich doch im Schlaf bei dir
+und red mit [D]dir.
+[D7]Wenn ich er[G]wachen tu,
+[D7]wenn ich er[G]wachen tu,
+[D7]bin ich al[G]lein.
+
+[G]Es vergeht kein Stund in der Nacht,
+da nicht mein Herz erwacht
+und an dich [D]denkt,
+[D7]dass du mir [G]tausendmal,
+[D7]dass du mir [G]tausendmal
+[D7]dein Herz ge[G]schenkt.
+`
+  },
+
+  {
+    id: "alles-neu-macht-der-mai",
+    titel: "Alles neu macht der Mai",
+    kategorie: "kinder",
+    tonart: "D",
+    text: `
+[D]Alles neu [A7]macht der Mai,
+[D]macht die Seele frisch und frei.
+Lasst das Haus, [A7]kommt heraus!
+[D]Windet einen Strauß!
+[A7]Rings erglänzet Sonnenschein,
+[D]duftend prangen Flur und Hain:
+Vogelsang, [A7]Hörnerklang
+[D]tönt den Wald entlang.
+`
+  },
+
+  {
+    id: "auf-einem-baum-ein-kuckuck",
+    titel: "Auf einem Baum ein Kuckuck",
+    kategorie: "kinder",
+    tonart: "G",
+    text: `
+[D7]Auf [G]einem Baum ein [D7]Kuckuck,
+[G]sim sa la dim bam ba sa la [D7]du sa la dim,
+auf [G]einem Baum ein [D7]Kuckuck [G]saß.
+
+[D7]Da [G]kam ein junger [D7]Jäger,
+[G]sim sa la dim bam ba sa la [D7]du sa la dim,
+da [G]kam ein junger [D7]Jägers[G]mann.
+
+[D7]Der [G]schoss den armen [D7]Kuckuck,
+[G]sim sa la dim bam ba sa la [D7]du sa la dim,
+der [G]schoss den armen [D7]Kuckuck [G]tot.
+
+[D7]Und [G]als ein Jahr ver[D7]gangen,
+[G]sim sa la dim bam ba sa la [D7]du sa la dim,
+und [G]als ein Jahr ver[D7]gangen [G]war,
+
+[D7]da [G]war der Kuckuck [D7]wieder,
+[G]sim sa la dim bam ba sa la [D7]du sa la dim,
+da [G]war der Kuckuck [D7]wieder [G]da.
+`
+  },
+
+  {
+    id: "ein-maennlein-steht-im-walde",
+    titel: "Ein Männlein steht im Walde",
+    kategorie: "kinder",
+    tonart: "G",
+    text: `
+[G]Ein Männlein steht im [D7]Wal[G]de
+ganz [D7]still und [G]stumm,
+es hat von lauter [D7]Pur[G]pur
+ein [D7]Mäntlein [G]um.
+[D7]Sagt, wer mag das [G]Männlein sein,
+[D7]das da steht im [G]Wald allein
+mit dem purpur[D7]roten Mänte[G]lein?
+
+[G]Das Männlein steht im [D7]Wal[G]de
+auf [D7]einem [G]Bein
+und hat auf seinem [D7]Haup[G]te
+schwarz [D7]Käpplein [G]klein.
+[D7]Sagt, wer mag das [G]Männlein sein,
+[D7]das da steht im [G]Wald allein
+mit dem kleinen [D7]schwarzen Käppe[G]lein?
+`
+  },
+
+  {
+    id: "ein-vogel-wollte-hochzeit-machen",
+    titel: "Ein Vogel wollte Hochzeit machen",
+    kategorie: "kinder",
+    tonart: "G",
+    text: `
+[G]Ein Vogel wollte [D7]Hochzeit machen
+[G]in dem grünen [D]Walde.
+Fidi[G]rallala, fidi[D7]rallala,
+fidi[G]ralla[D7]lala[G]la.
+
+[G]Die Drossel war der [D7]Bräutigam,
+die [G]Amsel war die [D]Braute.
+Fidi[G]rallala, fidi[D7]rallala,
+fidi[G]ralla[D7]lala[G]la.
+
+[G]Der Sperber, der [D7]Sperber,
+der [G]war der Hochzeits[D]werber.
+Fidi[G]rallala, fidi[D7]rallala,
+fidi[G]ralla[D7]lala[G]la.
+
+[G]Die Gänse und die [D7]Anten,
+die [G]warn die Musi[D]kanten.
+Fidi[G]rallala, fidi[D7]rallala,
+fidi[G]ralla[D7]lala[G]la.
+
+[G]Brautmutter war die [D7]Eule,
+nahm [G]Abschied mit Ge[D]heule.
+Fidi[G]rallala, fidi[D7]rallala,
+fidi[G]ralla[D7]lala[G]la.
+`
+  },
+
+  {
+    id: "es-klappert-die-muehle",
+    titel: "Es klappert die Mühle am rauschenden Bach",
+    kategorie: "kinder",
+    tonart: "G",
+    text: `
+[G]Es klappert die Mühle am [D7]rauschenden [G]Bach, klipp klapp.
+Bei Tag und bei Nacht ist der [D7]Müller stets [G]wach, klipp klapp.
+Er [D7]mahlet uns Korn zu dem [G]kräftigen Brot,
+und [D7]haben wir solches, so [G]hat’s keine Not.
+Klipp klapp, [D7]klipp klapp, [G]klipp klapp!
+
+[G]Flink laufen die Räder und [D7]drehen den [G]Stein, klipp klapp,
+und mahlen den Weizen zu [D7]Mehl uns so [G]fein, klipp klapp.
+Der [D7]Bäcker dann Zwieback und [G]Kuchen draus bäckt,
+der [D7]immer den Kindern be[G]sonders gut schmeckt.
+Klipp klapp, [D7]klipp klapp, [G]klipp klapp!
+
+[G]Wenn reichliche Körner das [D7]Ackerfeld [G]trägt, klipp klapp,
+die Mühle dann flink ihre [D7]Räder be[G]wegt, klipp klapp.
+Und [D7]schenkt uns der Himmel nur [G]immerdar Brot,
+so [D7]sind wir geborgen und [G]leiden nicht Not.
+Klipp klapp, [D7]klipp klapp, [G]klipp klapp!
+`
+  },
+
+  {
+    id: "es-tanzt-ein-bi-ba-butzemann",
+    titel: "Es tanzt ein Bi-Ba-Butzemann",
+    kategorie: "kinder",
+    tonart: "G",
+    text: `
+[G]Es tanzt ein Bi-Ba-Butzemann
+in [D7]unserm Haus he[G]rum, fidebum,
+es tanzt ein Bi-Ba-Butzemann
+in [D7]unserm Haus he[G]rum.
+Er [D7]rüttelt sich, er [G]schüttelt sich,
+er [D7]wirft sein Säcklein [G]hinter sich.
+Es tanzt ein Bi-Ba-Butzemann
+in [D7]unserm Haus he[G]rum.
+`
+  },
+
+  {
+    id: "gruen-gruen-gruen",
+    titel: "Grün, grün, grün sind alle meine Kleider",
+    kategorie: "kinder",
+    tonart: "G",
+    text: `
+[G]Grün, grün, [D7]grün sind alle meine [G]Kleider,
+grün, grün, [D7]grün ist alles, was ich [G]hab.
+Darum [C]lieb ich [D7]alles, was so [G]grün ist,
+weil mein [D7]Schatz ein Jäger [G]ist.
+
+[G]Rot, rot, [D7]rot sind alle meine [G]Kleider,
+rot, rot, [D7]rot ist alles, was ich [G]hab.
+Darum [C]lieb ich [D7]alles, was so [G]rot ist,
+weil mein [D7]Schatz ein Reiter [G]ist.
+
+[G]Blau, blau, [D7]blau sind alle meine [G]Kleider,
+blau, blau, [D7]blau ist alles, was ich [G]hab.
+Darum [C]lieb ich [D7]alles, was so [G]blau ist,
+weil mein [D7]Schatz ein Matrose [G]ist.
+
+[G]Schwarz, schwarz, [D7]schwarz sind alle meine [G]Kleider,
+schwarz, schwarz, [D7]schwarz ist alles, was ich [G]hab.
+Darum [C]lieb ich [D7]alles, was so [G]schwarz ist,
+weil mein [D7]Schatz ein Schornsteinfeger [G]ist.
+
+[G]Weiß, weiß, [D7]weiß sind alle meine [G]Kleider,
+weiß, weiß, [D7]weiß ist alles, was ich [G]hab.
+Darum [C]lieb ich [D7]alles, was so [G]weiß ist,
+weil mein [D7]Schatz ein Müller [G]ist.
+`
+  },
+
+  {
+    id: "guten-abend-gut-nacht",
+    titel: "Guten Abend, gut’ Nacht",
+    kategorie: "kinder",
+    tonart: "D",
+    text: `
+[D]Guten Abend, gut’ Nacht,
+mit Rosen bedacht,
+mit [A7]Näglein besteckt,
+schlupf unter die [D]Deck:
+Morgen [G]früh, wenn Gott [D]will,
+wirst du [A7]wieder ge[D]weckt,
+morgen [G]früh, wenn Gott [D]will,
+wirst du [A7]wieder ge[D]weckt.
+
+[D]Guten Abend, gut’ Nacht,
+von Englein bewacht,
+die [A7]zeigen im Traum
+dir Christkindleins [D]Baum.
+Schlaf nun [G]selig und [D]süß,
+schau im [A7]Traum ’s Para[D]dies,
+schlaf nun [G]selig und [D]süß,
+schau im [A7]Traum ’s Para[D]dies.
+`
+  },
+
+  {
+    id: "hopp-hopp-hopp",
+    titel: "Hopp, hopp, hopp, Pferdchen, lauf Galopp",
+    kategorie: "kinder",
+    tonart: "G",
+    text: `
+[G]Hopp, hopp, hopp!
+[D7]Pferdchen, lauf Ga[G]lopp!
+[D7]Über Stock und [G]über Steine,
+[D7]aber brich dir [G]nicht die Beine!
+Hopp, hopp, hopp, hopp, hopp!
+[D7]Pferdchen, lauf Ga[G]lopp!
+`
+  },
+
+  {
+    id: "ich-geh-mit-meiner-laterne",
+    titel: "Ich geh mit meiner Laterne",
+    kategorie: "kinder",
+    tonart: "G",
+    text: `
+[G]Ich geh mit meiner Laterne
+und [D7]meine Laterne mit [G]mir.
+Da oben leuchten die Sterne
+und [D7]unten, da leuchten [G]wir.
+Mein Licht ist aus, ich geh nach Haus,
+ra[D7]bimmel, rabammel, ra[G]bum.
+Mein Licht ist aus, ich geh nach Haus,
+ra[D7]bimmel, rabammel, ra[G]bum.
+`
+  },
+
+  {
+    id: "komm-lieber-mai-und-mache",
+    titel: "Komm, lieber Mai, und mache",
+    kategorie: "kinder",
+    tonart: "D",
+    text: `
+[D]Komm, lieber Mai, und mache
+die [A7]Bäume wieder [D]grün
+und lass mir an dem Bache
+die [A7]kleinen Veilchen [D]blühn!
+Wie [A7]möcht ich doch so [D]gerne
+ein [A7]Veilchen wieder [D]sehn,
+ach, [G]lieber Mai, wie [D]gerne
+ein[A7]mal spazieren [D]gehn!
+
+[D]Zwar Wintertage haben
+wohl [A7]auch der Freuden [D]viel;
+man kann im Schnee eins traben
+und [A7]treibt manch Abend[D]spiel,
+baut [A7]Häuserchen von [D]Karten,
+spielt [A7]Blindekuh und [D]Pfand,
+auch [G]gibt’s wohl Schlitten[D]fahrten
+aufs [A7]liebe freie [D]Land.
+`
+  },
+
+  {
+    id: "o-du-lieber-augustin",
+    titel: "O du lieber Augustin",
+    kategorie: "kinder",
+    tonart: "G",
+    text: `
+[G]O du lieber Augustin,
+[D7]Augustin, [G]Augustin,
+o du lieber Augustin,
+[D7]alles ist [G]hin.
+
+[D7]Geld ist weg, [G]Mäd’l ist weg,
+[D7]alles hin, [G]Augustin.
+O du lieber Augustin,
+[D7]alles ist [G]hin.
+
+[D7]Rock ist weg, [G]Stock ist weg,
+[D7]Augustin [G]liegt im Dreck,
+o du lieber Augustin,
+[D7]alles ist [G]hin.
+`
+  },
+
+  {
+    id: "zeigt-her-eure-fuesse",
+    titel: "Zeigt her eure Füße",
+    kategorie: "kinder",
+    tonart: "G",
+    text: `
+[G]Zeigt her eure Füße, zeigt her eure [D]Schuh
+und [A7]sehet den [D]fleißigen [A7]Waschfrauen [D]zu!
+Sie [G]waschen, sie waschen,
+sie wasch’n den ganzen [D]Tag,
+sie [A7]waschen, sie [D]waschen,
+sie [A7]wasch’n den ganzen [D]Tag.
+
+[G]Zeigt her eure Füße, zeigt her eure [D]Schuh
+und [A7]sehet den [D]fleißigen [A7]Waschfrauen [D]zu!
+Sie [G]wringen, sie wringen,
+sie wring’n den ganzen [D]Tag,
+sie [A7]wringen, sie [D]wringen,
+sie [A7]wring’n den ganzen [D]Tag.
+
+[G]Zeigt her eure Füße, zeigt her eure [D]Schuh
+und [A7]sehet den [D]fleißigen [A7]Waschfrauen [D]zu!
+Sie [G]hängen, sie hängen,
+sie häng’n den ganzen [D]Tag,
+sie [A7]hängen, sie [D]hängen,
+sie [A7]häng’n den ganzen [D]Tag.
+`
+  },
+
+  {
+    id: "amazing-grace",
+    titel: "Amazing Grace",
+    kategorie: "folk",
+    tonart: "G",
+    text: `
+[G]Amazing grace! How [C]sweet the [G]sound
+that saved a wretch like [D]me!
+I [G]once was lost, but [C]now am [G]found,
+was blind, but now [D]I [G]see.
+
+[G]’Twas grace that taught my [C]heart to [G]fear,
+and grace my fears re[D]lieved;
+how [G]precious did that [C]grace ap[G]pear
+the hour I first [D]be[G]lieved!
+
+[G]Through many dangers, [C]toils and [G]snares,
+I have already [D]come;
+’tis [G]grace hath brought me [C]safe thus [G]far,
+and grace will lead [D]me [G]home.
+`
+  },
+
+  {
+    id: "auld-lang-syne",
+    titel: "Auld Lang Syne",
+    kategorie: "folk",
+    tonart: "G",
+    text: `
+[G]Should auld acquaintance [D7]be forgot,
+and [G]never brought to [C]mind?
+Should [G]auld acquaintance [D7]be forgot,
+and [C]auld [D7]lang [G]syne?
+
+[G]For auld lang [D7]syne, my jo,
+for [G]auld lang [C]syne,
+we’ll [G]tak’ a cup o’ [D7]kindness yet,
+for [C]auld [D7]lang [G]syne.
+
+[G]And there’s a hand, my [D7]trusty fiere!
+And [G]gie’s a hand o’ [C]thine!
+And we’ll [G]tak’ a right gude-[D7]willie waught,
+for [C]auld [D7]lang [G]syne.
+`
+  },
+
+  {
+    id: "danny-boy",
+    titel: "Danny Boy",
+    kategorie: "folk",
+    tonart: "G",
+    text: `
+[G]Oh, Danny boy, the pipes, the pipes are [C]calling
+from glen to [G]glen, and down the mountain [D7]side.
+The summer’s [G]gone, and all the roses [C]falling,
+it’s you, it’s [G]you must [D7]go and I must [G]bide.
+But come ye [C]back when summer’s in the [G]meadow,
+or when the [Em]valley’s [C]hushed and white with [D7]snow,
+it’s I’ll be [G]here in [C]sunshine or in [G]shadow,
+oh, Danny boy, oh [Am]Danny [D7]boy, I love you [G]so!
+
+[G]But when ye come, and all the flowers are [C]dying,
+if I am [G]dead, as dead I well may [D7]be,
+ye’ll come and [G]find the place where I am [C]lying,
+and kneel and [G]say an [D7]Avé there for [G]me.
+And I shall [C]hear, though soft you tread a[G]bove me,
+and all my [Em]grave will [C]warmer, sweeter [D7]be,
+for you will [G]bend and [C]tell me that you [G]love me,
+and I shall sleep in [Am]peace un[D7]til you come to [G]me!
+`
+  },
+
+  {
+    id: "down-by-the-riverside",
+    titel: "Down by the Riverside",
+    kategorie: "folk",
+    tonart: "G",
+    text: `
+[G]Gonna lay down my burden
+down by the riverside,
+[D7]down by the riverside,
+[G]down by the riverside.
+Gonna lay down my burden
+[D7]down by the river[G]side.
+
+[G]I ain’t gonna [C]study war no more,
+[G]study war no more,
+[D7]ain’t gonna study war no [G]more.
+
+[G]Gonna lay down my sword and shield
+down by the riverside,
+[D7]down by the riverside,
+[G]down by the riverside.
+Gonna lay down my sword and shield
+[D7]down by the river[G]side.
+
+[G]Gonna put on my golden shoes
+down by the riverside,
+[D7]down by the riverside,
+[G]down by the riverside.
+Gonna put on my golden shoes
+[D7]down by the river[G]side.
+`
+  },
+
+  {
+    id: "drunken-sailor",
+    titel: "Drunken Sailor",
+    kategorie: "folk",
+    tonart: "Am",
+    text: `
+[Am]What shall we do with a drunken sailor,
+[G]what shall we do with a drunken sailor,
+[Am]what shall we do with a drunken sailor
+[G]early in the [Am]morning?
+
+[Am]Way, hey, and up she rises,
+[G]way, hey, and up she rises,
+[Am]way, hey, and up she rises
+[G]early in the [Am]morning!
+
+[Am]Put him in the longboat and make him bail her,
+[G]put him in the longboat and make him bail her,
+[Am]put him in the longboat and make him bail her
+[G]early in the [Am]morning!
+
+[Am]Pull out the plug and wet him all over,
+[G]pull out the plug and wet him all over,
+[Am]pull out the plug and wet him all over
+[G]early in the [Am]morning!
+`
+  },
+
+  {
+    id: "home-on-the-range",
+    titel: "Home on the Range",
+    kategorie: "folk",
+    tonart: "G",
+    text: `
+[G]Oh, give me a home where the [C]buffalo roam,
+where the [G]deer and the [A7]antelope [D7]play,
+where [G]seldom is heard a dis[C]couraging word
+and the [G]skies are not [D7]cloudy all [G]day.
+
+[G]Home, [D7]home on the [G]range,
+where the deer and the [A7]antelope [D7]play;
+where [G]seldom is heard a dis[C]couraging word
+and the [G]skies are not [D7]cloudy all [G]day.
+`
+  },
+
+  {
+    id: "loch-lomond",
+    titel: "Loch Lomond",
+    kategorie: "folk",
+    tonart: "G",
+    text: `
+[G]By yon bonnie [Em]banks and by [C]yon bonnie [D]braes,
+where the [G]sun shines [Em]bright on Loch [C]Lo[D]mond,
+where [C]me and my [G]true love were [Em]ever wont to [C]gae,
+on the [G]bonnie, bonnie [C]banks o’ [D]Loch [G]Lomond.
+
+[G]O ye’ll tak’ the [Em]high road, and [C]I’ll tak’ the [D]low road,
+and [G]I’ll be in [Em]Scotland a[C]fore [D]ye,
+but [C]me and my [G]true love will [Em]never meet a[C]gain,
+on the [G]bonnie, bonnie [C]banks o’ [D]Loch [G]Lomond.
+`
+  },
+
+  {
+    id: "michael-row-the-boat-ashore",
+    titel: "Michael, Row the Boat Ashore",
+    kategorie: "folk",
+    tonart: "D",
+    text: `
+[D]Michael, row the boat ashore, halle[G]lu[D]jah!
+Michael, row the boat a[Em]shore, halle[A7]lu[D]jah!
+
+[D]Michael boat a gospel boat, halle[G]lu[D]jah!
+Michael boat a gospel [Em]boat, halle[A7]lu[D]jah!
+
+[D]Gabriel blow the trumpet horn, halle[G]lu[D]jah!
+Gabriel blow the trumpet [Em]horn, halle[A7]lu[D]jah!
+
+[D]Jordan stream is wide and deep, halle[G]lu[D]jah!
+Jordan stream is wide and [Em]deep, halle[A7]lu[D]jah!
+`
+  },
+
+  {
+    id: "molly-malone",
+    titel: "Molly Malone",
+    kategorie: "folk",
+    tonart: "G",
+    text: `
+[G]In Dublin’s fair [Em]city, where the [Am]girls are so [D7]pretty,
+I [G]first set my [Em]eyes on sweet [Am]Molly Ma[D7]lone,
+as she [G]wheeled her wheel-[Em]barrow
+through [Am]streets broad and [D7]narrow,
+crying, “[G]Cockles and [Em]mussels, a[Am]live, a[D7]live, [G]oh!”
+
+[G]“Alive, alive, [Em]oh, a[Am]live, alive, [D7]oh,”
+crying, “[G]Cockles and [Em]mussels, a[Am]live, a[D7]live, [G]oh!”
+
+[G]She was a fish[Em]monger, but [Am]sure ’twas no [D7]wonder,
+for [G]so were her [Em]father and [Am]mother be[D7]fore,
+and they [G]each wheel’d their [Em]barrow
+through [Am]streets broad and [D7]narrow,
+crying, “[G]Cockles and [Em]mussels, a[Am]live, a[D7]live, [G]oh!”
+
+[G]She died of a [Em]fever, and [Am]no one could [D7]save her,
+and [G]that was the [Em]end of sweet [Am]Molly Ma[D7]lone.
+But her [G]ghost wheels her [Em]barrow
+through [Am]streets broad and [D7]narrow,
+crying, “[G]Cockles and [Em]mussels, a[Am]live, a[D7]live, [G]oh!”
+`
+  },
+
+  {
+    id: "my-bonnie",
+    titel: "My Bonnie Lies over the Ocean",
+    kategorie: "folk",
+    tonart: "G",
+    text: `
+[G]My Bonnie lies [C]over the [G]ocean,
+my Bonnie lies [A7]over the [D]sea,
+my [G]Bonnie lies [C]over the [G]ocean,
+oh, [C]bring back my [D7]Bonnie to [G]me.
+
+[G]Bring back, [C]bring [A7]back,
+[D7]bring back my Bonnie to [G]me, to me.
+Bring back, [C]bring [A7]back,
+[D7]bring back my Bonnie to [G]me.
+
+[G]Last night as I [C]lay on my [G]pillow,
+last night as I [A7]lay on my [D]bed,
+last [G]night as I [C]lay on my [G]pillow,
+I [C]dreamt that my [D7]Bonnie was [G]dead.
+
+[G]The winds have blown [C]over the [G]ocean,
+the winds have blown [A7]over the [D]sea,
+the [G]winds have blown [C]over the [G]ocean
+and [C]brought back my [D7]Bonnie to [G]me.
+`
+  },
+
+  {
+    id: "nobody-knows-the-trouble-ive-seen",
+    titel: "Nobody Knows the Trouble I’ve Seen",
+    kategorie: "folk",
+    tonart: "G",
+    text: `
+[G]Nobody knows the [C]trouble I’ve [G]seen,
+nobody knows my [D7]sorrow,
+[G]nobody knows the [C]trouble I’ve [G]seen,
+glory [D7]halle[G]lujah!
+
+[G]Sometimes I’m up, sometimes I’m down,
+oh, yes, [D7]Lord,
+[G]sometimes I’m almost to the ground,
+oh, [D7]yes, [G]Lord.
+
+[G]Although you see me going ’long so,
+oh, yes, [D7]Lord,
+[G]I have my trials here below,
+oh, [D7]yes, [G]Lord.
+`
+  },
+
+  {
+    id: "old-macdonald-had-a-farm",
+    titel: "Old MacDonald Had a Farm",
+    kategorie: "folk",
+    tonart: "G",
+    text: `
+[G]Old MacDonald [C]had a [G]farm, E-I-[D7]E-I-[G]O!
+And on his farm he [C]had a [G]cow, E-I-[D7]E-I-[G]O!
+With a moo-moo here and a moo-moo there,
+here a moo, there a moo,
+everywhere a moo-moo,
+Old MacDonald [C]had a [G]farm, E-I-[D7]E-I-[G]O!
+`
+  },
+
+  {
+    id: "red-river-valley",
+    titel: "Red River Valley",
+    kategorie: "folk",
+    tonart: "G",
+    text: `
+[G]From this valley they say you are going.
+We will miss your bright eyes and sweet [D7]smile,
+for they [G]say you are taking the [C]sunshine
+that has [D7]brightened our pathway a[G]while.
+
+[G]So come sit by my side if you love me.
+Do not hasten to bid me a[D7]dieu.
+Just re[G]member the Red River [C]Valley
+and the [D7]cowboy that has loved you so [G]true.
+`
+  },
+
+  {
+    id: "row-row-row-your-boat",
+    titel: "Row, Row, Row Your Boat",
+    kategorie: "folk",
+    tonart: "D",
+    text: `
+[D]Row, row, row your boat
+gently down the stream;
+merrily, merrily, merrily, merrily,
+[A7]life is but a [D]dream!
+`
+  },
+
+  {
+    id: "swing-low-sweet-chariot",
+    titel: "Swing Low, Sweet Chariot",
+    kategorie: "folk",
+    tonart: "G",
+    text: `
+[G]Swing low, sweet [C]chari[G]ot,
+coming for to carry me [D7]home,
+[G]swing low, sweet [C]chari[G]ot,
+coming for to [D7]carry me [G]home.
+
+[G]I looked over Jordan and [C]what did I [G]see?
+Coming for to carry me [D7]home,
+a [G]band of angels [C]coming after [G]me,
+coming for to [D7]carry me [G]home.
+
+[G]I’m sometimes up, I’m [C]sometimes [G]down,
+coming for to carry me [D7]home,
+but [G]still my soul feels [C]heavenly [G]bound,
+coming for to [D7]carry me [G]home.
+`
+  },
+
+  {
+    id: "twinkle-twinkle-little-star",
+    titel: "Twinkle, Twinkle, Little Star",
+    kategorie: "folk",
+    tonart: "D",
+    text: `
+[D]Twinkle, twinkle, [G]little [D]star,
+[G]how I [D]wonder [A7]what you [D]are!
+Up above [G]the world [D]so [A]high,
+[D]like a [G]diamond [D]in the [A]sky.
+[D]Twinkle, twinkle, [G]little [D]star,
+[G]how I [D]wonder [A7]what you [D]are!
+`
+  },
+
+  {
+    id: "when-the-saints-go-marching-in",
+    titel: "When the Saints Go Marching In",
+    kategorie: "folk",
+    tonart: "G",
+    text: `
+[G]Oh, when the saints go marching in,
+oh, when the saints go marching [D7]in,
+oh Lord, I [G]want to be in that [C]number,
+when the [G]saints go [D7]marching [G]in.
+
+[G]Oh, when the drums begin to bang,
+oh, when the drums begin to [D7]bang,
+oh Lord, I [G]want to be in that [C]number,
+when the [G]saints go [D7]marching [G]in.
+
+[G]Oh, when the stars fall from the sky,
+oh, when the stars fall from the [D7]sky,
+oh Lord, I [G]want to be in that [C]number,
+when the [G]saints go [D7]marching [G]in.
+`
+  },
+
+  {
+    id: "99-luftballons",
+    titel: "99 Luftballons",
+    interpret: "Nena",
+    kategorie: "pop",
+    tonart: "D",
+    hinweis: "Zum Mitspielen mit der Aufnahme: Kapodaster in den 2. Bund.",
+    link: "https://tabs.ultimate-guitar.com/tab/nena/99-luftballons-chords-77786",
+    folge: `
+Strophe:
+D Em G A
+
+Refrain:
+D Em G A
+`
+  },
+
+  {
+    id: "blowin-in-the-wind",
+    titel: "Blowin’ in the Wind",
+    interpret: "Bob Dylan",
+    kategorie: "pop",
+    tonart: "G",
+    link: "https://www.ultimate-guitar.com/search.php?search_type=title&value=Bob+Dylan+Blowin%27+in+the+Wind",
+    folge: `
+Strophe:
+G C G G
+G C D D
+G C G G
+G C D D
+
+Refrain:
+C D G Em
+C D G G
+`
+  },
+
+  {
+    id: "boulevard-of-broken-dreams",
+    titel: "Boulevard of Broken Dreams",
+    interpret: "Green Day",
+    kategorie: "pop",
+    tonart: "Em",
+    hinweis: "Zum Mitspielen mit der Aufnahme: Kapodaster in den 1. Bund.",
+    link: "https://tabs.ultimate-guitar.com/tab/green_day/boulevard_of_broken_dreams_chords_146744",
+    folge: `
+Strophe:
+Em G D A
+
+Refrain:
+C G D Em
+C G D Em
+C G D Em
+C G H7 H7
+`
+  },
+
+  {
+    id: "brown-eyed-girl",
+    titel: "Brown Eyed Girl",
+    interpret: "Van Morrison",
+    kategorie: "pop",
+    tonart: "G",
+    link: "https://www.ultimate-guitar.com/search.php?search_type=title&value=Van+Morrison+Brown+Eyed+Girl",
+    folge: `
+Strophe:
+G C G D
+
+Refrain:
+C D G Em
+C D G D
+`
+  },
+
+  {
+    id: "budapest",
+    titel: "Budapest",
+    interpret: "George Ezra",
+    kategorie: "pop",
+    tonart: "G",
+    link: "https://tabs.ultimate-guitar.com/tab/george-ezra/budapest-chords-1456194",
+    folge: `
+Strophe:
+G G G G
+
+Vor dem Refrain:
+C C G G
+
+Refrain:
+D C G G
+`
+  },
+
+  {
+    id: "chasing-cars",
+    titel: "Chasing Cars",
+    interpret: "Snow Patrol",
+    kategorie: "pop",
+    tonart: "A",
+    link: "https://www.ultimate-guitar.com/search.php?search_type=title&value=Snow+Patrol+Chasing+Cars",
+    folge: `
+Strophe:
+A E D A
+
+Refrain:
+A E D A
+`
+  },
+
+  {
+    id: "counting-stars",
+    titel: "Counting Stars",
+    interpret: "OneRepublic",
+    kategorie: "pop",
+    tonart: "Am",
+    hinweis: "Zum Mitspielen mit der Aufnahme: Kapodaster in den 4. Bund.",
+    link: "https://www.ultimate-guitar.com/search.php?search_type=title&value=OneRepublic+Counting+Stars",
+    folge: `
+Strophe:
+Am C G F
+
+Refrain:
+Am C G F
+`
+  },
+
+  {
+    id: "good-riddance-time-of-your-life",
+    titel: "Good Riddance (Time of Your Life)",
+    interpret: "Green Day",
+    kategorie: "pop",
+    tonart: "G",
+    link: "https://tabs.ultimate-guitar.com/tab/green-day/good-riddance-time-of-your-life-chords-12835",
+    folge: `
+Strophe:
+G G C D
+
+Vor dem Refrain:
+Em D C G
+
+Refrain:
+Em G Em G
+Em D G G
+`
+  },
+
+  {
+    id: "hallelujah",
+    titel: "Hallelujah",
+    interpret: "Leonard Cohen",
+    kategorie: "pop",
+    tonart: "C",
+    link: "https://www.ultimate-guitar.com/search.php?search_type=title&value=Leonard+Cohen+Hallelujah",
+    folge: `
+Strophe:
+C Am C Am
+F G C G
+C F G Am
+F G E7 Am
+
+Refrain:
+F F Am Am
+F F C G
+C C
+`
+  },
+
+  {
+    id: "have-you-ever-seen-the-rain",
+    titel: "Have You Ever Seen the Rain",
+    interpret: "Creedence Clearwater Revival",
+    kategorie: "pop",
+    tonart: "C",
+    link: "https://tabs.ultimate-guitar.com/tab/creedence-clearwater-revival/have-you-ever-seen-the-rain-chords-56479",
+    folge: `
+Strophe:
+C C C C
+G G C C
+
+Refrain:
+F G C Am
+F G C C
+`
+  },
+
+  {
+    id: "hey-jude",
+    titel: "Hey Jude",
+    interpret: "The Beatles",
+    kategorie: "pop",
+    tonart: "D",
+    hinweis: "Zum Mitspielen mit der Aufnahme: Kapodaster in den 3. Bund.",
+    link: "https://www.ultimate-guitar.com/search.php?search_type=title&value=The+Beatles+Hey+Jude",
+    folge: `
+Strophe:
+D A A7 D
+G D A D
+
+Zwischenteil:
+D7 G Em A7 D
+
+Schluss:
+D C G D
+`
+  },
+
+  {
+    id: "horse-with-no-name",
+    titel: "Horse with No Name",
+    interpret: "America",
+    kategorie: "pop",
+    tonart: "Em",
+    link: "https://www.ultimate-guitar.com/search.php?search_type=title&value=America+Horse+with+No+Name",
+    folge: `
+Strophe:
+Em D Em D
+
+Refrain:
+Em D Em D
+`
+  },
+
+  {
+    id: "hurt",
+    titel: "Hurt",
+    interpret: "Johnny Cash",
+    kategorie: "pop",
+    tonart: "Am",
+    link: "https://tabs.ultimate-guitar.com/tab/johnny_cash/hurt_chords_89849",
+    folge: `
+Strophe:
+Am C D Am
+
+Refrain:
+Am F C G
+`
+  },
+
+  {
+    id: "im-yours",
+    titel: "I’m Yours",
+    interpret: "Jason Mraz",
+    kategorie: "pop",
+    tonart: "G",
+    hinweis: "Zum Mitspielen mit der Aufnahme: Kapodaster in den 4. Bund.",
+    link: "https://www.ultimate-guitar.com/search.php?search_type=title&value=Jason+Mraz+I%27m+Yours",
+    folge: `
+Strophe:
+G D Em C
+
+Refrain:
+G D Em C
+`
+  },
+
+  {
+    id: "jolene",
+    titel: "Jolene",
+    interpret: "Dolly Parton",
+    kategorie: "pop",
+    tonart: "Am",
+    hinweis: "Zum Mitspielen mit der Aufnahme: Kapodaster in den 4. Bund.",
+    link: "https://www.ultimate-guitar.com/search.php?search_type=title&value=Dolly+Parton+Jolene",
+    folge: `
+Strophe:
+Am C G Am
+G Em Am Am
+
+Refrain:
+Am C G Am
+G Em Am Am
+`
+  },
+
+  {
+    id: "la-bamba",
+    titel: "La Bamba",
+    interpret: "Ritchie Valens",
+    kategorie: "pop",
+    tonart: "C",
+    link: "https://www.ultimate-guitar.com/search.php?search_type=title&value=Ritchie+Valens+La+Bamba",
+    folge: `
+Strophe:
+C F G G
+
+Refrain:
+C F G G
+`
+  },
+
+  {
+    id: "mad-world",
+    titel: "Mad World",
+    interpret: "Gary Jules",
+    kategorie: "pop",
+    tonart: "Em",
+    hinweis: "Zum Mitspielen mit der Aufnahme: Kapodaster in den 1. Bund.",
+    link: "https://www.ultimate-guitar.com/search.php?search_type=title&value=Gary+Jules+Mad+World",
+    folge: `
+Strophe:
+Em G D A
+
+Refrain:
+Em A Em A
+`
+  },
+
+  {
+    id: "no-woman-no-cry",
+    titel: "No Woman, No Cry",
+    interpret: "Bob Marley",
+    kategorie: "pop",
+    tonart: "C",
+    link: "https://www.ultimate-guitar.com/search.php?search_type=title&value=Bob+Marley+No+Woman%2C+No+Cry",
+    folge: `
+Strophe:
+C G Am F
+
+Refrain:
+C G Am F
+C F C G
+`
+  },
+
+  {
+    id: "perfect",
+    titel: "Perfect",
+    interpret: "Ed Sheeran",
+    kategorie: "pop",
+    tonart: "G",
+    hinweis: "Zum Mitspielen mit der Aufnahme: Kapodaster in den 1. Bund.",
+    link: "https://www.ultimate-guitar.com/search.php?search_type=title&value=Ed+Sheeran+Perfect",
+    folge: `
+Strophe:
+G Em C D
+
+Refrain:
+Em C G D
+`
+  },
+
+  {
+    id: "radioactive",
+    titel: "Radioactive",
+    interpret: "Imagine Dragons",
+    kategorie: "pop",
+    tonart: "Am",
+    hinweis: "Zum Mitspielen mit der Aufnahme: Kapodaster in den 2. Bund.",
+    link: "https://www.ultimate-guitar.com/search.php?search_type=title&value=Imagine+Dragons+Radioactive",
+    folge: `
+Strophe:
+Am C G D
+
+Refrain:
+Am C G D
+`
+  },
+
+  {
+    id: "ring-of-fire",
+    titel: "Ring of Fire",
+    interpret: "Johnny Cash",
+    kategorie: "pop",
+    tonart: "G",
+    link: "https://www.ultimate-guitar.com/search.php?search_type=title&value=Johnny+Cash+Ring+of+Fire",
+    folge: `
+Strophe:
+G C G G
+G D G G
+
+Refrain:
+D C G G
+D C G G
+G C G G
+G D G G
+`
+  },
+
+  {
+    id: "riptide",
+    titel: "Riptide",
+    interpret: "Vance Joy",
+    kategorie: "pop",
+    tonart: "Am",
+    hinweis: "Zum Mitspielen mit der Aufnahme: Kapodaster in den 1. Bund.",
+    link: "https://www.ultimate-guitar.com/search.php?search_type=title&value=Vance+Joy+Riptide",
+    folge: `
+Strophe:
+Am G C C
+
+Refrain:
+Am G C C
+`
+  },
+
+  {
+    id: "save-tonight",
+    titel: "Save Tonight",
+    interpret: "Eagle-Eye Cherry",
+    kategorie: "pop",
+    tonart: "Am",
+    link: "https://www.ultimate-guitar.com/search.php?search_type=title&value=Eagle-Eye+Cherry+Save+Tonight",
+    folge: `
+Strophe:
+Am F C G
+
+Refrain:
+Am F C G
+`
+  },
+
+  {
+    id: "shallow",
+    titel: "Shallow",
+    interpret: "Lady Gaga & Bradley Cooper",
+    kategorie: "pop",
+    tonart: "G",
+    link: "https://tabs.ultimate-guitar.com/tab/misc-soundtrack/a-star-is-born-shallow-chords-2488086",
+    folge: `
+Strophe:
+Em D G G
+C G D D
+
+Refrain:
+Am D G D Em
+Am D G D Em
+`
+  },
+
+  {
+    id: "sweet-home-alabama",
+    titel: "Sweet Home Alabama",
+    interpret: "Lynyrd Skynyrd",
+    kategorie: "pop",
+    tonart: "D",
+    link: "https://www.ultimate-guitar.com/search.php?search_type=title&value=Lynyrd+Skynyrd+Sweet+Home+Alabama",
+    folge: `
+Strophe:
+D C G G
+
+Refrain:
+D C G G
+`
+  },
+
+  {
+    id: "the-sound-of-silence",
+    titel: "The Sound of Silence",
+    interpret: "Simon & Garfunkel",
+    kategorie: "pop",
+    tonart: "Am",
+    hinweis: "Zum Mitspielen mit der Aufnahme: Kapodaster in den 6. Bund.",
+    link: "https://tabs.ultimate-guitar.com/tab/simon-garfunkel/the-sound-of-silence-chords-760185",
+    folge: `
+Strophe:
+Am G G Am
+C F C C
+C F C C
+F F C C
+G G Am Am
+`
+  },
+
+  {
+    id: "twist-and-shout",
+    titel: "Twist and Shout",
+    interpret: "The Beatles",
+    kategorie: "pop",
+    tonart: "D",
+    link: "https://www.ultimate-guitar.com/search.php?search_type=title&value=The+Beatles+Twist+and+Shout",
+    folge: `
+Strophe:
+D G A7 A7
+
+Refrain:
+D G A7 A7
+`
+  },
+
+  {
+    id: "ueber-den-wolken",
+    titel: "Über den Wolken",
+    interpret: "Reinhard Mey",
+    kategorie: "pop",
+    tonart: "G",
+    link: "https://tabs.ultimate-guitar.com/tab/946605",
+    folge: `
+Strophe:
+G Am D G
+
+Refrain:
+G Am D G
+C G D G
+`
+  },
+
+  {
+    id: "viva-la-vida",
+    titel: "Viva la Vida",
+    interpret: "Coldplay",
+    kategorie: "pop",
+    tonart: "G",
+    hinweis: "Zum Mitspielen mit der Aufnahme: Kapodaster in den 1. Bund.",
+    link: "https://www.ultimate-guitar.com/search.php?search_type=title&value=Coldplay+Viva+la+Vida",
+    folge: `
+Strophe:
+C D G Em
+
+Refrain:
+C D G Em
+`
+  },
+
+  {
+    id: "wagon-wheel",
+    titel: "Wagon Wheel",
+    interpret: "Old Crow Medicine Show",
+    kategorie: "pop",
+    tonart: "G",
+    hinweis: "Zum Mitspielen mit der Aufnahme: Kapodaster in den 2. Bund.",
+    link: "https://www.ultimate-guitar.com/search.php?search_type=title&value=Old+Crow+Medicine+Show+Wagon+Wheel",
+    folge: `
+Strophe:
+G D Em C
+G D C C
+
+Refrain:
+G D Em C
+G D C C
+`
+  },
+
+  {
+    id: "wish-you-were-here",
+    titel: "Wish You Were Here",
+    interpret: "Pink Floyd",
+    kategorie: "pop",
+    tonart: "G",
+    link: "https://tabs.ultimate-guitar.com/tab/pink-floyd/wish-you-were-here-chords-44555",
+    folge: `
+Strophe:
+C D Am G
+D C Am G
+`
+  },
+
+  {
+    id: "wonderwall",
+    titel: "Wonderwall",
+    interpret: "Oasis",
+    kategorie: "pop",
+    tonart: "Em",
+    hinweis: "Zum Mitspielen mit der Aufnahme: Kapodaster in den 2. Bund.",
+    link: "https://www.ultimate-guitar.com/search.php?search_type=title&value=Oasis+Wonderwall",
+    folge: `
+Strophe:
+Em G D A7
+
+Vor dem Refrain:
+C D Em Em
+C D G D
+
+Refrain:
+C Em G Em
 `
   },
 
