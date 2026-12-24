@@ -36,7 +36,7 @@ function vereinfache(text) {
     .trim();
 }
 
-const suchtexte = new Map(LIEDER.map((lied) => [lied, vereinfache(lied.titel + " " + lied.text)]));
+const suchtexte = new Map(LIEDER.map((lied) => [lied, vereinfache([lied.titel, lied.interpret, lied.text].filter(Boolean).join(" "))]));
 
 // "Alle Lieder" steht immer oben, danach folgen die Kategorien aus songs.js.
 const LISTEN = [
@@ -107,14 +107,9 @@ function baueWort(wort, akkordName) {
   return span;
 }
 
-function zeigeLied() {
-  const halbtoene = einstellungen.transponiert[aktuellesLied.id] || 0;
-  const tonart = neueTonart(aktuellesLied.tonart, halbtoene);
-  const akkordName = (akkord) => transponiere(akkord, halbtoene, tonart.mitB);
-
-  $("lied-titel").textContent = aktuellesLied.titel;
-  $("lied-text").style.fontSize = einstellungen.schrift + "px";
-  $("lied-text").replaceChildren(...aktuellesLied.text.trim().split(/\n\s*\n/).map((strophe) => {
+// Baut das Lied mit Text: Strophen mit Akkorden über den Silben.
+function baueStrophen(text, akkordName) {
+  return text.trim().split(/\n\s*\n/).map((strophe) => {
     const absatz = document.createElement("section");
     for (const zeile of strophe.split("\n")) {
       const div = document.createElement("div");
@@ -123,7 +118,46 @@ function zeigeLied() {
       absatz.append(div);
     }
     return absatz;
-  }));
+  });
+}
+
+// Baut das Lied ohne Text: Überschriften wie "Refrain" und darunter die Akkorde.
+function baueFolge(folge, akkordName) {
+  return folge.trim().split(/\n\s*\n/).map((teil) => {
+    const absatz = document.createElement("section");
+    for (const zeile of teil.split("\n")) {
+      if (zeile.endsWith(":")) {
+        const titel = document.createElement("h2");
+        titel.textContent = zeile.slice(0, -1);
+        absatz.append(titel);
+      } else {
+        const reihe = document.createElement("div");
+        reihe.className = "folge";
+        for (const akkord of zeile.trim().split(/\s+/)) reihe.append(element("griff", akkordName(akkord)), " ");
+        absatz.append(reihe);
+      }
+    }
+    return absatz;
+  });
+}
+
+function zeigeLied() {
+  const halbtoene = einstellungen.transponiert[aktuellesLied.id] || 0;
+  const tonart = neueTonart(aktuellesLied.tonart, halbtoene);
+  const akkordName = (akkord) => transponiere(akkord, halbtoene, tonart.mitB);
+
+  $("lied-titel").textContent = aktuellesLied.titel;
+  $("lied-text").style.fontSize = einstellungen.schrift + "px";
+  $("lied-text").replaceChildren(...(aktuellesLied.folge
+    ? baueFolge(aktuellesLied.folge, akkordName)
+    : baueStrophen(aktuellesLied.text, akkordName)));
+
+  $("lied-interpret").textContent = aktuellesLied.interpret || "";
+  $("lied-interpret").hidden = !aktuellesLied.interpret;
+  $("lied-hinweis").textContent = aktuellesLied.hinweis || "";
+  $("lied-hinweis").hidden = !aktuellesLied.hinweis || halbtoene !== 0; // gilt nur für die Originalgriffe
+  $("lied-link").href = aktuellesLied.link || "#";
+  $("lied-link").hidden = !aktuellesLied.link;
 
   const versatz = halbtoene === 0 ? "±0" : (halbtoene > 0 ? "+" : "−") + Math.abs(halbtoene);
   $("tonart").replaceChildren(element("tonart-name", tonart.name), element("tonart-versatz", versatz));

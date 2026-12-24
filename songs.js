@@ -10,6 +10,13 @@
 
   Akkorde stehen in eckigen Klammern direkt vor der Silbe: Blät[G]ter
   Eine Leerzeile beginnt eine neue Strophe.
+  Bei neueren Songs ist der Text geschützt. Sie haben statt "text":
+
+    folge      Nur die Akkorde. Eine Zeile mit : am Ende ist eine Überschrift.
+    interpret  Wer das Lied singt
+    link       Die Seite mit dem Songtext
+    hinweis    Freiwillig, z. B. zum Kapodaster
+
   Schreibweise deutsch: H7 (nicht B7), B (nicht Bb). Sonst C#, F#, Eb, Ab.
 */
 
@@ -17,6 +24,7 @@
 const KATEGORIEN = [
   { id: "weihnachten", name: "Weihnachtslieder" },
   { id: "kinder", name: "Kinderlieder" },
+  { id: "pop", name: "Pop & Rock" },
 ];
 
 const LIEDER = [
@@ -946,6 +954,152 @@ Gott im [A7]Himmel hat an [D]allen
 seine [A7]Lust, sein Wohlge[D]fallen,
 kennt auch dich und [A7]hat dich [D]lieb,
 kennt auch [A7]dich und hat dich [D]lieb.
+`
+  },
+
+  {
+    id: "bad-moon-rising",
+    titel: "Bad Moon Rising",
+    interpret: "Creedence Clearwater Revival",
+    kategorie: "pop",
+    tonart: "D",
+    link: "https://tabs.ultimate-guitar.com/tab/creedence-clearwater-revival/bad-moon-rising-chords-15892",
+    folge: `
+Strophe:
+D A G D
+
+Refrain:
+G D A G D
+`
+  },
+
+  {
+    id: "knockin-on-heavens-door",
+    titel: "Knockin’ on Heaven’s Door",
+    interpret: "Bob Dylan",
+    kategorie: "pop",
+    tonart: "G",
+    link: "https://tabs.ultimate-guitar.com/tab/bob-dylan/knockin-on-heavens-door-chords-66587",
+    folge: `
+Strophe:
+G D Am Am
+G D C C
+
+Refrain:
+G D Am Am
+G D C C
+`
+  },
+
+  {
+    id: "leaving-on-a-jet-plane",
+    titel: "Leaving on a Jet Plane",
+    interpret: "John Denver",
+    kategorie: "pop",
+    tonart: "G",
+    link: "https://tabs.ultimate-guitar.com/tab/john-denver/leaving-on-a-jet-plane-chords-32979",
+    folge: `
+Strophe:
+G C G C
+G C D D
+
+Refrain:
+G C G C
+G C D D
+`
+  },
+
+  {
+    id: "let-it-be",
+    titel: "Let It Be",
+    interpret: "The Beatles",
+    kategorie: "pop",
+    tonart: "C",
+    link: "https://tabs.ultimate-guitar.com/tab/the-beatles/let-it-be-chords-60690",
+    folge: `
+Strophe:
+C G Am F
+C G F C
+
+Refrain:
+Am G F C
+C G F C
+`
+  },
+
+  {
+    id: "stand-by-me",
+    titel: "Stand by Me",
+    interpret: "Ben E. King",
+    kategorie: "pop",
+    tonart: "G",
+    hinweis: "Zum Mitspielen mit der Aufnahme: Kapodaster in den 2. Bund.",
+    link: "https://tabs.ultimate-guitar.com/tab/ben-e-king/stand-by-me-chords-1724608",
+    folge: `
+Strophe:
+G G Em Em
+C D G G
+
+Refrain:
+G G Em Em
+C D G G
+`
+  },
+
+  {
+    id: "take-me-home-country-roads",
+    titel: "Take Me Home, Country Roads",
+    interpret: "John Denver",
+    kategorie: "pop",
+    tonart: "G",
+    hinweis: "Zum Mitspielen mit der Aufnahme: Kapodaster in den 2. Bund.",
+    link: "https://tabs.ultimate-guitar.com/tab/john_denver/take_me_home_country_roads_chords_57606",
+    folge: `
+Strophe:
+G Em D C G
+
+Refrain:
+G D Em C
+G D C G
+
+Zwischenteil:
+Em D G G
+C G D D
+Em F C G
+D D D7 D7
+`
+  },
+
+  {
+    id: "whats-up",
+    titel: "What’s Up?",
+    interpret: "4 Non Blondes",
+    kategorie: "pop",
+    tonart: "G",
+    hinweis: "Zum Mitspielen mit der Aufnahme: Kapodaster in den 2. Bund.",
+    link: "https://tabs.ultimate-guitar.com/tab/4-non-blondes/whats-up-chords-349210",
+    folge: `
+Strophe:
+G Am C G
+
+Refrain:
+G Am C G
+`
+  },
+
+  {
+    id: "zombie",
+    titel: "Zombie",
+    interpret: "The Cranberries",
+    kategorie: "pop",
+    tonart: "Em",
+    link: "https://tabs.ultimate-guitar.com/tab/the-cranberries/zombie-chords-844902",
+    folge: `
+Strophe:
+Em C G D
+
+Refrain:
+Em C G D
 `
   },
 

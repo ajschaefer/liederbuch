@@ -73,6 +73,23 @@ a, button { touch-action: manipulation; -webkit-tap-highlight-color: transparent
 }
 #lied-text section { margin-bottom: 1.6em; }
 
+/* Songs ohne Text: nur Überschriften und Akkorde */
+#lied-interpret { margin: -.75rem 0 1.25rem; color: var(--leise); }
+#lied-hinweis { color: var(--leise); }
+#lied-text h2 { margin: 0 0 .4em; font-size: .85em; font-weight: 600; color: var(--leise); }
+.folge { display: flex; flex-wrap: wrap; gap: .3em .4em; margin-bottom: .3em; }
+.griff { min-width: 2.2em; color: var(--akkord); font-size: 1.25em; font-weight: 700; }
+#lied-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 1.1rem;
+  border-radius: 10px;
+  background: var(--flaeche);
+  color: var(--akkord);
+  text-decoration: none;
+}
+
 /* Umgebrochene Zeilen rücken ein, damit man sieht, dass sie zusammengehören. */
 .zeile { padding-left: 1em; text-indent: -1em; margin-bottom: .3em; }
 .wort-text { white-space: nowrap; }
